@@ -17,4 +17,4 @@ Always remember - these tests are intended to break it if possible: [Dilbert on 
 * The test pair does ad-hoc testing to find issues not covered by acceptance
   criteria.
 * All found bugs are reported as GitHub issues and are added to a "Bugs" check
-  list on the Trello card (see [[Bug Reports]]).
+  list on the Trello card.
