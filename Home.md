@@ -1,6 +1,6 @@
-## Machinery
+## Introduction
 
-is a systems management toolkit for Linux. It supports configuration discovery, system validation, and service migration.
+Machinery is a systems management toolkit for Linux. It supports configuration discovery, system validation, and service migration.
 
 If this is your first time hearing about Machinery, we recommend starting with the [Machinery website](http://machinery-project.org).
 
