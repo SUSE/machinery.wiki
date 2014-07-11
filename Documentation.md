@@ -8,7 +8,7 @@ In addition to the man page there is command line help accessible by `machinery 
 
 We might want to add additional documents describing specific work flows or more high-level descriptions in the future.
 
-Our development work flow includes writing documentation for all user-visible parts of the tool. So the man page always should be up to date. Having documentation done is part of our [[Definition of Done]].
+Our development work flow includes writing documentation for all user-visible parts of the tool. So the man page always should be up to date.
 
 We also maintain a [NEWS file](https://github.com/SUSE/machinery/blob/master/NEWS) describing all changes relevant to users of the tool. It serves as a change log.
 
