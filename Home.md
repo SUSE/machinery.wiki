@@ -4,8 +4,19 @@ Machinery is a systems management toolkit for Linux. It supports configuration d
 
 If this is your first time hearing about Machinery, we recommend starting with the [Machinery website](http://machinery-project.org).
 
-## Documentation
+## User documentation
 
-For now our primary user documentation is the [`machinery` man page](https://github.com/SUSE/machinery/tree/master/man). This is where all information required or helpful for using the tool is collected.
+Our primary user documentation is the [`machinery` man page](https://github.com/SUSE/machinery/tree/master/man). This contains the reference documentation for using Machinery including a higher-level overview and examples. When you have installed machinery on your system you can run `man machinery` to view it.
 
-This wiki is the main source of documentation for developers working with (or contributing to) the Machinery project.
+This Wiki provides a place for collecting additional documentation, in particular for users. It is open to contributions by everybody interested.
+
+## Developer documentation
+
+Technical documentation is primarily collected in the [`docs`](https://github.com/SUSE/machinery/tree/master/docs) directory in the code repository. There you can find design documents for the internals of Machinery.
+
+Machinery is open source. We welcome contributions. Plese read the guidelines in the CONTRIBUTING.md for more details.
+
+There is some supplementary information for developers here:
+
+* [Commit Guidelines]
+* [Licensing]
