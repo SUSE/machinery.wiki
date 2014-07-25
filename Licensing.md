@@ -34,6 +34,6 @@ Source files written by other people should include corresponding license header
 
 ### Licenses of dependencies
 
-All ruby gems that we use in our code must be GPL v3 compatible. We checked this and they were all ok. There is a full list of [Licenses-of-used-ruby-gems].
+All ruby gems that we use in our code must be GPL v3 compatible. We checked this and they were all ok. There is a full list of [[licenses of the used ruby gems|Licenses-of-used-ruby-gems]].
 
 For checking additional gems in the future, there's a list of [GPL-compatible](https://www.gnu.org/licenses/license-list.html#GPLCompatibleLicenses) and [-incompatible](https://www.gnu.org/licenses/license-list.html#GPLIncompatibleLicenses) licenses on gnu.org.
