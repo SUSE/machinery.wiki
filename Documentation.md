@@ -14,6 +14,6 @@ We also maintain a [NEWS file](https://github.com/SUSE/machinery/blob/master/NEW
 
 ## Developer documentation
 
-We currently don't have any specific developer information targeted at third party developers.
+There is some developer documentation in the [docs](https://github.com/SUSE/machinery/tree/master/docs) directory in the machinery git repository.
 
-The best reference for developers is the [source code](https://github.com/SUSE/machinery). When we will provide APIs meant to be used by third party developers we will add appropriate documentation.
+The most complete reference for developers is the [source code](https://github.com/SUSE/machinery), though. When we will provide APIs meant to be used by third party developers we will add appropriate documentation.
