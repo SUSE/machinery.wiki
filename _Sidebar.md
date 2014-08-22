@@ -1,3 +1,5 @@
+* [[Wiki Home|Home]]
+
 ## Using Machinery
 
 * [[Installation]]
