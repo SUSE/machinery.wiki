@@ -82,14 +82,46 @@ the directory `config_files`. The config file from the example above is stored
 at `~/.machinery/mini/config_files/etc/ntp.conf`.
 
 ### global schema
+
+The global schema contains as meta information the format_version, date of the last modification and the hostname.
+
 ### config files
+
+The config file scheme contains entries for all information related to config files. It contains the name of each config file, the package it originated from and the package version. 
+It also covers the user that owns the file, the group and the the permission bits. If something got changed for a config file, the changes are stored withing this scheme as well. These changes can be for the user owning the file, the group or the access permission bits. In case the file has been deleted then this is stored here as well.
+
 ### changed-managed-files
+
+Here all information relating to managed files that got changed since they got installed is stored. It contains again the config file name, its orginating package and the package version. Beside that it gets stored if user, group, permissions or the file content was changed or if the file was deleted.
+
 ### unmanaged-files
+
+this schema holds information about the unmanaged files which have not been installed from a package but got created manually or by script but ar not part of the rpm database. About them is always stored the name and the filetype - if it is a file, a directory or a link.
+For extracted and stored files, additionally the user and group for the file, its size, type as well as its permissions get saved. 
+For extracted and stored directories additionally the directory content is stored and if the file is a link we only store its type.
+
+
 ### os
+
+This schema contains entries for the OS name, its version and the architecture.
+
 ### users
+
+The users schema stores all user related information and at least contains the users name, his password, user id, group id, comments in /etc/password, the location of his home dir as well as the configured shell.  
+Beyond these minimum stored items it also can contain the encrypted password, the date of the last password change, when it has to be changed latest and how long before that date the user will be reminded of the required password change.
+
 ### groups
+
+Similar as for users also group related information is stored in this scheme. The entries are simply the group name, a group password, the group id and users in it.
+
 ### repositories
+
+Here all information for repositories configured in the inspected system get stored. The repo alias, it repo name, its url, type, if it is enabled and if autorefresh is on, if the gpg key is checked for it and the repository priority.
+
 ### packages
+
+
+
 ### patterns
 ### services
 
