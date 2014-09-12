@@ -182,13 +182,48 @@ This schema contains entries for the OS name, its version and the architecture.
 The users schema stores all user related information and at least contains the users name, his password, user id, group id, comments in /etc/password, the location of his home dir as well as the configured shell.  
 Beyond these minimum stored items it also can contain the encrypted password, the date of the last password change, when it has to be changed latest and how long before that date the user will be reminded of the required password change.
 
+| item               | description | type    |
+|--------------------|-------------|---------|
+| name               |             | string  |
+| password           |             | string  |
+| uid                |             | integer |
+| gid                |             | integer |
+| comment            |             | sttring |
+| home               |             | string  |
+| shell              |             | string  |
+| encrypted password |             | string  |
+| last_changed_state |             | integer |
+| min_days           |             | integer |
+| max_days           |             | integer |
+| warn_days          |             | integer |
+| disable_days       |             | integer |
+| disabled_data      |             | integer |
+
 ### groups
 
 Similar as for users also group related information is stored in this scheme. The entries are simply the group name, a group password, the group id and users in it.
 
+| item     | description | type             |
+|----------|-------------|------------------|
+| name     |             | string           |
+| password |             | string           |
+| gid      |             | integer          |
+| users    |             | array of strings |
+
 ### repositories
 
 Here all information for repositories configured in the inspected system get stored. The repo alias, it repo name, its url, type, if it is enabled and if autorefresh is on, if the gpg key is checked for it and the repository priority.
+
+| item        | description | type                |
+|-------------|-------------|---------------------|
+| alias       |             | string              |
+| name        |             | string              |
+| type        |             | enum                |
+| url         |             | uri formated string |
+| enabled     |             | boolean             |
+| autorefresh |             | boolean             |
+| gpgcheck    |             | boolean             |
+| priority    |             | integer             |
 
 ### packages
 
