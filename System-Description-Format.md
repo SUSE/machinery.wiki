@@ -83,13 +83,13 @@ at `~/.machinery/mini/config_files/etc/ntp.conf`.
 
 ### global schema
 
-The global schema contains as meta information the format_version, date of the last modification and the hostname.
+The global schema contains a meta object that holds this information about the inspected system:
 
 | item           | description | type            |
 |----------------|-------------|-----------------|
-| format_version |             | integer         |
-| modified       |             | formated string |
-| hostname       |             | fomrated string |
+| format_version | version of used schema | integer, minimum 1 |
+| modified       | last modification date | date formated string |
+| hostname       | the hostname of the inspected system | hostname formated string |
 
 ### config files
 
