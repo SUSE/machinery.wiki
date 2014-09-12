@@ -90,6 +90,10 @@ The global schema contains as meta information the format_version, date of the l
 The config file scheme contains entries for all information related to config files. It contains the name of each config file, the package it originated from and the package version. 
 It also covers the user that owns the file, the group and the the permission bits. If something got changed for a config file, the changes are stored withing this scheme as well. These changes can be for the user owning the file, the group or the access permission bits. In case the file has been deleted then this is stored here as well.
 
+|----------------|---------------------|
+|                |                     |
+|----------------|---------------------|
+
 ### changed-managed-files
 
 Here all information relating to managed files that got changed since they got installed is stored. It contains again the config file name, its orginating package and the package version. Beside that it gets stored if user, group, permissions or the file content was changed or if the file was deleted.
