@@ -124,6 +124,14 @@ Here all information for repositories configured in the inspected system get sto
 
 ### packages
 
+| item     | description | type    | required |   |
+|----------|-------------|---------|----------|---|
+| name     |             | string  | x        |   |
+| version  |             | string  | x        |   |
+| release  |             | string  | x        |   |
+| arch     |             | string  | x        |   |
+| vendor   |             | string  | x        |   |
+| checksum |             | pattern | x        |   |
 
 
 ### patterns
