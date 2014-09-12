@@ -171,6 +171,12 @@ For extracted and stored directories additionally the directory content is store
 
 This schema contains entries for the OS name, its version and the architecture.
 
+| item         | description | type   |
+|--------------|-------------|--------|
+| name         |             | string |
+| version      |             | string |
+| architecture |             | string |
+
 ### users
 
 The users schema stores all user related information and at least contains the users name, his password, user id, group id, comments in /etc/password, the location of his home dir as well as the configured shell.  
