@@ -169,26 +169,26 @@ in case of errors:
 
 ### unmanaged-files
 
-this schema holds information about the unmanaged files which have not been installed from a package but got created manually or by script but ar not part of the rpm database. About them is always stored the name and the filetype - if it is a file, a directory or a link.
+this schema holds information about the unmanaged files which have not been installed from a package but got created manually or by script 
 For extracted and stored files, additionally the user and group for the file, its size, type as well as its permissions get saved. 
 For extracted and stored directories additionally the directory content is stored and if the file is a link we only store its type.
 
 | item | description | type   |
 |------|-------------|--------|
-| name |             | string |
+| name | file name   | string |
 
-when files not extracted:
+When files are not extracted only the name and the type is saved:
 
 | item | description | type |
 |------|-------------|------|
-| type |             | enum |
+| type | filetype - dir, file or link | enum |
 
-when files extracted:
+When files get extracted however, we save much more information on them:
 
 | item  | description | type   |
 |-------|-------------|--------|
-| user  |             | string |
-| group |             | string |
+| user  | file owner  | string |
+| group | file group  | string |
 
 when extracted file type is file:
 
