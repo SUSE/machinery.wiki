@@ -115,6 +115,35 @@ Example:
 
 The config file scheme contains entries for all information related to managed config files.
 
+Example:
+```json
+"config_files": [
+    {
+      "name": "/etc/crontab",
+      "package_name": "cronie",
+      "package_version": "1.4.11",
+      "status": "changed",
+      "changes": [
+        "md5"
+      ],
+      "user": "root",
+      "group": "root",
+      "mode": "600"
+    },
+    {
+      "name": "/etc/default/grub",
+      "package_name": "grub2",
+      "package_version": "2.02~beta2",
+      "status": "changed",
+      "changes": [
+        "mode",
+        "md5"
+      ],
+      "user": "root",
+      "group": "root",
+      "mode": "600"
+    }
+```
 | item            | description                          | type                       | 
 |-----------------|--------------------------------------|----------------------------|
 | name            | config filename                      | string                     | 
