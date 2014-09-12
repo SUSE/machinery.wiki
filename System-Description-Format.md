@@ -85,6 +85,12 @@ at `~/.machinery/mini/config_files/etc/ntp.conf`.
 
 The global schema contains as meta information the format_version, date of the last modification and the hostname.
 
+| item           | description | type            |
+|----------------|-------------|-----------------|
+| format_version |             | integer         |
+| modified       |             | formated string |
+| hostname       |             | fomrated string |
+
 ### config files
 
 The config file scheme contains entries for all information related to config files. It contains the name of each config file, the package it originated from and the package version. 
