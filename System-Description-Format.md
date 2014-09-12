@@ -166,6 +166,45 @@ this schema holds information about the unmanaged files which have not been inst
 For extracted and stored files, additionally the user and group for the file, its size, type as well as its permissions get saved. 
 For extracted and stored directories additionally the directory content is stored and if the file is a link we only store its type.
 
+| item | description | type   |
+|------|-------------|--------|
+| name |             | string |
+
+when files not extracted:
+
+| item | description | type |
+|------|-------------|------|
+| type |             | enum |
+
+when files extracted:
+
+| item  | description | type   |
+|-------|-------------|--------|
+| user  |             | string |
+| group |             | string |
+
+when extracted file type is file:
+
+| item | description | type           |
+|------|-------------|----------------|
+| type |             | enum           |
+| size |             | integer        |
+| mode |             | string pattern |
+
+when extracted file is a directory:
+
+| item  | description | type           |
+|-------|-------------|----------------|
+| type  |             | enum           |
+| size  |             | integer        |
+| mode  |             | string pattern |
+| files |             | integer        |
+
+whne extracted file is a link:
+
+| item | description | type |
+|------|-------------|------|
+| type |             | enum |
 
 ### os
 
