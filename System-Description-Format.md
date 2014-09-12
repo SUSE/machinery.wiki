@@ -135,7 +135,24 @@ Here all information for repositories configured in the inspected system get sto
 
 
 ### patterns
+
+| item    | description | type   | required |   |
+|---------|-------------|--------|----------|---|
+| name    |             | string | x        |   |
+| version |             | string | x        |   |
+| vendor  |             | string | x        |   |
+
 ### services
+
+| item        | description | type   | required |   |
+|-------------|-------------|--------|----------|---|
+| init_system |             | string | x        |   |
+| state       |             | array  | x        |   |
+
+| item  | description | type   | required |   |
+|-------|-------------|--------|----------|---|
+| name  |             | string | x        |   |
+| state |             | array  | x        |   |
 
 ## Versioning
 
