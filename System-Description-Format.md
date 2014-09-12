@@ -97,9 +97,9 @@ The config file scheme contains entries for all information related to managed c
 
 | item            | description | type   | 
 |-----------------|-------------|--------|
-| name            |config filename | string | 
-| package_name    |name of package config files originates from | string | 
-| package_version |version of package  | string | 
+| name            | config filename | string | 
+| package_name    | name of package config files originates from | string | 
+| package_version | version of package  | string | 
 
 If something got changed for a config file, the changes are stored within this scheme as well:
 
