@@ -285,6 +285,32 @@ Example:
 
 The users schema stores all user related information.
 
+Example:
+```json
+"users": [
+    {
+      "name": "+",
+      "password": "",
+      "uid": null,
+      "gid": null,
+      "comment": "",
+      "home": "",
+      "shell": ""
+    },
+    {
+      "name": "bin",
+      "password": "x",
+      "uid": 1,
+      "gid": 1,
+      "comment": "bin",
+      "home": "/bin",
+      "shell": "/bin/bash",
+      "encrypted_password": "*",
+      "last_changed_date": 16266
+    }
+```
+
+
 | item               | description | type    |
 |--------------------|-------------|---------|
 | name               | Username    | string  |
