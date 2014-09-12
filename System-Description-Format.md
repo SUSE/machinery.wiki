@@ -169,9 +169,7 @@ in case of errors:
 
 ### unmanaged-files
 
-this schema holds information about the unmanaged files which have not been installed from a package but got created manually or by script 
-For extracted and stored files, additionally the user and group for the file, its size, type as well as its permissions get saved. 
-For extracted and stored directories additionally the directory content is stored and if the file is a link we only store its type.
+This schema holds information about the unmanaged files which have not been installed from a package but got created manually or by script.
 
 | item | description | type   |
 |------|-------------|--------|
@@ -226,8 +224,7 @@ This schema contains entries for the OS name, its version and the architecture.
 
 ### users
 
-The users schema stores all user related information and at least contains the users name, his password, user id, group id, comments in /etc/password, the location of his home dir as well as the configured shell.  
-Beyond these minimum stored items it also can contain the encrypted password, the date of the last password change, when it has to be changed latest and how long before that date the user will be reminded of the required password change.
+The users schema stores all user related information.
 
 | item               | description | type    |
 |--------------------|-------------|---------|
@@ -252,10 +249,10 @@ Similar as for users also group related information is stored in this scheme. Th
 
 | item     | description | type             |
 |----------|-------------|------------------|
-| name     |             | string           |
-| password |             | string           |
-| gid      |             | integer          |
-| users    |             | array of strings |
+| name     | Group name  | string           |
+| password | Group password | string           |
+| gid      | Group ID    | integer          |
+| users    | User ID     | array of strings |
 
 ### repositories
 
@@ -263,10 +260,10 @@ Here all information for repositories configured in the inspected system get sto
 
 | item        | description | type                |
 |-------------|-------------|---------------------|
-| alias       |             | string              |
-| name        |             | string              |
-| type        |             | enum                |
-| url         |             | uri formated string |
+| alias       | Repo alias  | string              |
+| name        | Repository alias | string              |
+| type        | Repository type, e.g. yast2 | enum                |
+| url         | The Repository URL | uri formated string |
 | enabled     |             | boolean             |
 | autorefresh |             | boolean             |
 | gpgcheck    |             | boolean             |
@@ -276,33 +273,33 @@ Here all information for repositories configured in the inspected system get sto
 
 | item     | description | type    | required |   |
 |----------|-------------|---------|----------|---|
-| name     |             | string  | x        |   |
-| version  |             | string  | x        |   |
-| release  |             | string  | x        |   |
-| arch     |             | string  | x        |   |
-| vendor   |             | string  | x        |   |
-| checksum |             | pattern | x        |   |
+| name     | Package name           | string  | x        |   |
+| version  | Package version            | string  | x        |   |
+| release  | Package release            | string  | x        |   |
+| arch     | Hardware architecture package runs on            | string  | x        |   |
+| vendor   | Package vendor            | string  | x        |   |
+| checksum | md5 checksum of package            | pattern | x        |   |
 
 
 ### patterns
 
-| item    | description | type   | required |   |
-|---------|-------------|--------|----------|---|
-| name    |             | string | x        |   |
-| version |             | string | x        |   |
-| vendor  |             | string | x        |   |
+| item    | description | type   | required |
+|---------|-------------|--------|----------|
+| name    | Pattern name            | string |
+| version | Pattern version            | string |
+| vendor  | Pattern vendor            | string |
 
 ### services
 
-| item        | description | type   | required |   |
-|-------------|-------------|--------|----------|---|
-| init_system |             | string | x        |   |
-| state       |             | array  | x        |   |
+| item        | description | type   | 
+|-------------|-------------|--------|
+| init_system |             | string | 
+| state       |             | array  | x
 
-| item  | description | type   | required |   |
-|-------|-------------|--------|----------|---|
-| name  |             | string | x        |   |
-| state |             | array  | x        |   |
+| item  | description | type   | 
+|-------|-------------|--------|
+| name  |             | string | 
+| state |             | array  | 
 
 ## Versioning
 
