@@ -119,10 +119,46 @@ when change is deletion:
 
 in case of errors:
 
+| item          | description | type   |
+|---------------|-------------|--------|
+| status        |             | enum   |
+| error_message |             | string |
 
 ### changed-managed-files
 
 Here all information relating to managed files that got changed since they got installed is stored. It contains again the config file name, its orginating package and the package version. Beside that it gets stored if user, group, permissions or the file content was changed or if the file was deleted.
+
+| item            | description | type   |
+|-----------------|-------------|--------|
+| name            |             | string |
+| package name    |             | string |
+| package_version |             | string |
+
+| item   | description | type  | required |   |
+|--------|-------------|-------|----------|---|
+| status |             | enum  | x        |   |
+
+when change is modification:
+
+| item    | description | type           |
+|---------|-------------|----------------|
+| changes |             | array          |
+| mode    |             | string pattern |
+| user    |             | string         |
+| group   |             | string         |
+
+when change is deletion:
+
+| item    | description | type  |
+|---------|-------------|-------|
+| changes |             | array |
+
+in case of errors:
+
+| item          | description | type   |
+|---------------|-------------|--------|
+| status        |             | enum   |
+| error_message |             | string |
 
 ### unmanaged-files
 
