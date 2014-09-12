@@ -108,21 +108,24 @@ If something got changed for a config file, the changes are stored within this s
 | status | the change status of the config file | enum  | 
 
 And depending on the kind of change different data can be stored.
-For modified files:
+For modified files
+
 | item    | description | type           |
 |---------|-------------|----------------|
 | changes | what is changed | array          |
 | mode    | the permissions of the file | string pattern |
 | user    | the file owner | string         |
-| group   | the group owning hte file | string         |
+| group   | the group owning the file | string |
 
 
-for deleted files:
+for deleted files
+
 | item    | description | type  |
 |---------|-------------|-------|
 | changes | what is changed | array |
 
-in case of errors: 
+in case of errors
+
 | item          | description | type   |
 |---------------|-------------|--------|
 | status        | error status | enum   |
@@ -138,9 +141,9 @@ Here all information relating to managed files that got changed since they got i
 | package name    |             | string |
 | package_version |             | string |
 
-| item   | description | type  | required |   |
-|--------|-------------|-------|----------|---|
-| status |             | enum  | x        |   |
+| item   | description | type  | 
+|--------|-------------|-------|
+| status |             | enum  |
 
 when change is modification:
 
