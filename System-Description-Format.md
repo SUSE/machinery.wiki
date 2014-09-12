@@ -85,12 +85,7 @@ at `~/.machinery/mini/config_files/etc/ntp.conf`.
 
 The global schema contains a meta object that holds this information about the inspected system:
 
-| item            | description                          | type                       |
-|-----------------|--------------------------------------|----------------------------|
-| format_version  | version of used schema               | integer, minimum 1         |
-| modified        | last modification date for scope     | formated string (date)     |
-| hostname        | the hostname of the inspected system | formated string (hostname) |
-
+Example:
 ```json
 "meta": {
     "format_version": 1,
@@ -108,6 +103,13 @@ The global schema contains a meta object that holds this information about the i
     }
 }
 ```
+
+| item            | description                          | type                       |
+|-----------------|--------------------------------------|----------------------------|
+| format_version  | version of used schema               | integer, minimum 1         |
+| modified        | last modification date for scope     | formated string (date)     |
+| hostname        | the hostname of the inspected system | formated string (hostname) |
+
 
 ### config files
 
