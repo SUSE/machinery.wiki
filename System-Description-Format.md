@@ -93,42 +93,40 @@ The global schema contains a meta object that holds this information about the i
 
 ### config files
 
-The config file scheme contains entries for all information related to config files. It contains the name of each config file, the package it originated from and the package version. 
-It also covers the user that owns the file, the group and the the permission bits. If something got changed for a config file, the changes are stored withing this scheme as well. These changes can be for the user owning the file, the group or the access permission bits. In case the file has been deleted then this is stored here as well.
+The config file scheme contains entries for all information related to managed config files.
 
-| item            | description | type   | required |   |
-|-----------------|-------------|--------|----------|---|
-| name            |             | string | x        |   |
-| package_name    |             | string | x        |   |
-| package_version |             | string |          |   |
+| item            | description | type   | 
+|-----------------|-------------|--------|
+| name            |config filename | string | 
+| package_name    |name of package config files originates from | string | 
+| package_version |version of package  | string | 
 
-for changed files:
+If something got changed for a config file, the changes are stored within this scheme as well:
 
-| item   | description | type  | required |   |
-|--------|-------------|-------|----------|---|
-| status |             | enum  | x        |   |
+| item   | description | type  | 
+|--------|-------------|-------|
+| status | the change status of the config file | enum  | 
 
-when change is modification:
-
+And depending on the kind of change different data can be stored.
+For modified files:
 | item    | description | type           |
 |---------|-------------|----------------|
-| changes |             | array          |
-| mode    |             | string pattern |
-| user    |             | string         |
-| group   |             | string         |
+| changes | what is changed | array          |
+| mode    | the permissions of the file | string pattern |
+| user    | the file owner | string         |
+| group   | the group owning hte file | string         |
 
-when change is deletion:
 
+for deleted files:
 | item    | description | type  |
 |---------|-------------|-------|
-| changes |             | array |
+| changes | what is changed | array |
 
-in case of errors:
-
+in case of errors: 
 | item          | description | type   |
 |---------------|-------------|--------|
-| status        |             | enum   |
-| error_message |             | string |
+| status        | error status | enum   |
+| error_message | the actual error message | string |
 
 ### changed-managed-files
 
