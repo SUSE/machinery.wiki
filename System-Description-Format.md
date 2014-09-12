@@ -265,6 +265,16 @@ when the extracted file is a link:
 
 This schema contains entries for the OS name, its version and the architecture.
 
+Example:
+
+```json
+  "os": {
+    "name": "SUSE Linux Enterprise Server 12",
+    "version": "12 Beta 10",
+    "architecture": "x86_64"
+  }
+```
+
 | item         | description | type   |
 |--------------|-------------|--------|
 | name         | Operating system name | string |
@@ -331,6 +341,21 @@ Here all information for repositories configured in the inspected system get sto
 
 
 ### patterns
+
+Example:
+```json
+  "patterns": [
+    {
+      "name": "Minimal",
+      "version": "12",
+      "release": "44.1"
+    },
+    {
+      "name": "base",
+      "version": "12",
+      "release": "44.1"
+    }
+```
 
 | item    | description | type   | required |
 |---------|-------------|--------|----------|
