@@ -137,35 +137,35 @@ Here all information relating to managed files that got changed since they got i
 
 | item            | description | type   |
 |-----------------|-------------|--------|
-| name            |             | string |
-| package name    |             | string |
-| package_version |             | string |
+| name            | name of file | string |
+| package name    | package name file originates from | string |
+| package_version | version of package | string |
 
 | item   | description | type  | 
 |--------|-------------|-------|
-| status |             | enum  |
+| status | the change status of the file | enum  |
 
 when change is modification:
 
 | item    | description | type           |
 |---------|-------------|----------------|
-| changes |             | array          |
-| mode    |             | string pattern |
-| user    |             | string         |
-| group   |             | string         |
+| changes | what is changed | array          |
+| mode    | file permissions | string pattern |
+| user    | file owner | string         |
+| group   | file group | string         |
 
 when change is deletion:
 
 | item    | description | type  |
 |---------|-------------|-------|
-| changes |             | array |
+| changes | set to 'deletion' | array |
 
 in case of errors:
 
 | item          | description | type   |
 |---------------|-------------|--------|
-| status        |             | enum   |
-| error_message |             | string |
+| status        | error status | enum  |
+| error_message | actual error message | string |
 
 ### unmanaged-files
 
