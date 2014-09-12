@@ -85,51 +85,51 @@ at `~/.machinery/mini/config_files/etc/ntp.conf`.
 
 The global schema contains a meta object that holds this information about the inspected system:
 
-| item           | description | type            |
-|----------------|-------------|-----------------|
-| format_version | version of used schema | integer, minimum 1 |
-| modified       | last modification date | formated string (date) |
-| hostname       | the hostname of the inspected system | formated string (hostname) |
+| item            | description                          | type                       |
+|-----------------|--------------------------------------|----------------------------|
+| format_version  | version of used schema               | integer, minimum 1         |
+| modified        | last modification date               | formated string (date)     |
+| hostname        | the hostname of the inspected system | formated string (hostname) |
 
 ### config files
 
 The config file scheme contains entries for all information related to managed config files.
 
-| item            | description | type   | 
-|-----------------|-------------|--------|
-| name            | config filename | string | 
-| package_name    | name of package config files originates from | string | 
-| package_version | version of package  | string | 
+| item            | description                          | type                       | 
+|-----------------|--------------------------------------|----------------------------|
+| name            | config filename                      | string                     | 
+| package_name    | packagename config file comes from   | string                     | 
+| package_version | version of package                   | string                     | 
 
 If something got changed for a config file, the changes are stored within this scheme as well:
 
-| item   | description | type  | 
-|--------|-------------|-------|
-| status | the change status of the config file | enum  | 
+| item            | description                          | type                       | 
+|-----------------|--------------------------------------|----------------------------|
+| status          | the change status of the config file | enum                       | 
 
 And depending on the kind of change different data can be stored.
 For modified files
 
-| item    | description | type           |
-|---------|-------------|----------------|
-| changes | what is changed | array          |
-| mode    | the permissions of the file | string pattern |
-| user    | the file owner | string         |
-| group   | the group owning the file | string |
+| item            | description                          | type                       |
+|-----------------|--------------------------------------|----------------------------|
+| changes         | what is changed                      | array                      |
+| mode            | the permissions of the file          | string pattern             |
+| user            | the file owner                       | string                     |
+| group           | the group owning the file            | string                     |
 
 
 for deleted files
 
-| item    | description | type  |
-|---------|-------------|-------|
-| changes | what is changed | array |
+| item            | description                          | type                       |
+|-----------------|--------------------------------------|----------------------------|
+| changes         | what is changed                      | array                      |
 
 in case of errors
 
-| item          | description | type   |
-|---------------|-------------|--------|
-| status        | error status | enum   |
-| error_message | the actual error message | string |
+| item            | description                          | type                       |
+|-----------------|--------------------------------------|----------------------------|
+| status          | error status                         | enum                       |
+| error_message   | the actual error message             | string                     |
 
 ### changed-managed-files
 
