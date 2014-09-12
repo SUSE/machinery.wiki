@@ -91,7 +91,7 @@ The global schema contains a meta object that holds this information about the i
 | modified        | last modification date for scope     | formated string (date)     |
 | hostname        | the hostname of the inspected system | formated string (hostname) |
 
-'''"meta": {
+```"meta": {
     "format_version": 1,
     "services": {
       "modified": "2014-09-09T08:27:51Z",
@@ -105,7 +105,7 @@ The global schema contains a meta object that holds this information about the i
       "modified": "2014-09-09T08:27:51Z",
       "hostname": "192.168.121.109"
     }
-}'''
+}```
 
 ### config files
 
