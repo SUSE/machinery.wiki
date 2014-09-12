@@ -220,9 +220,9 @@ This schema contains entries for the OS name, its version and the architecture.
 
 | item         | description | type   |
 |--------------|-------------|--------|
-| name         |             | string |
-| version      |             | string |
-| architecture |             | string |
+| name         | Operating system name | string |
+| version      | Operation system name | string |
+| architecture | Hardware architecture Operating system runs on | string |
 
 ### users
 
@@ -231,17 +231,17 @@ Beyond these minimum stored items it also can contain the encrypted password, th
 
 | item               | description | type    |
 |--------------------|-------------|---------|
-| name               |             | string  |
-| password           |             | string  |
-| uid                |             | integer |
-| gid                |             | integer |
-| comment            |             | sttring |
-| home               |             | string  |
-| shell              |             | string  |
-| encrypted password |             | string  |
-| last_changed_state |             | integer |
-| min_days           |             | integer |
-| max_days           |             | integer |
+| name               | Username    | string  |
+| password           | Password    | string  |
+| uid                | User ID     | integer |
+| gid                | Group ID    | integer |
+| comment            | Some freeform comment | string |
+| home               | Location of users home directory | string  |
+| shell              | User login shell            | string  |
+| encrypted password | The password in encrypted format            | string  |
+| last_changed_state | The last password change            | integer |
+| min_days           | minimum days until new password change            | integer |
+| max_days           | maximum day until new password            | integer |
 | warn_days          |             | integer |
 | disable_days       |             | integer |
 | disabled_data      |             | integer |
