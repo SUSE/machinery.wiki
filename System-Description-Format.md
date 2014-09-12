@@ -183,35 +183,36 @@ When files are not extracted only the name and the type is saved:
 |------|-------------|------|
 | type | filetype - dir, file or link | enum |
 
-When files get extracted however, we save much more information on them:
+When files get extracted however, we save much more information on them, for all we save:
 
 | item  | description | type   |
 |-------|-------------|--------|
 | user  | file owner  | string |
 | group | file group  | string |
 
+The the depending on the file type again different information 
 when extracted file type is file:
 
 | item | description | type           |
 |------|-------------|----------------|
-| type |             | enum           |
-| size |             | integer        |
-| mode |             | string pattern |
+| type | filetype - file | enum           |
+| size | file size | integer        |
+| mode | file permission | string pattern |
 
 when extracted file is a directory:
 
 | item  | description | type           |
 |-------|-------------|----------------|
-| type  |             | enum           |
-| size  |             | integer        |
-| mode  |             | string pattern |
-| files |             | integer        |
+| type  | filetype - dir           | enum           |
+| size  | file size            | integer        |
+| mode  | file permissions            | string pattern |
+| files | files inside the directory            | integer        |
 
-whne extracted file is a link:
+when the extracted file is a link:
 
 | item | description | type |
 |------|-------------|------|
-| type |             | enum |
+| type | file type - link   | enum |
 
 ### os
 
