@@ -88,8 +88,8 @@ The global schema contains a meta object that holds this information about the i
 | item           | description | type            |
 |----------------|-------------|-----------------|
 | format_version | version of used schema | integer, minimum 1 |
-| modified       | last modification date | date formated string |
-| hostname       | the hostname of the inspected system | hostname formated string |
+| modified       | last modification date | formated string (date) |
+| hostname       | the hostname of the inspected system | formated string (hostname) |
 
 ### config files
 
