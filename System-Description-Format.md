@@ -184,6 +184,29 @@ in case of errors
 
 Here all information relating to managed files that got changed since they got installed is stored. It contains again the config file name, its orginating package and the package version. Beside that it gets stored if user, group, permissions or the file content was changed or if the file was deleted.
 
+```json
+"changed_managed_files": [
+    {
+      "name": "/etc/cron.daily/logrotate",
+      "package_name": "logrotate",
+      "package_version": "3.8.7",
+      "status": "changed",
+      "changes": [
+        "deleted"
+      ]
+    },
+    {
+      "name": "/etc/cron.daily/mdadm",
+      "package_name": "mdadm",
+      "package_version": "3.3.1",
+      "status": "changed",
+      "changes": [
+        "deleted"
+      ]
+    }
+]
+```
+
 | item            | description | type   |
 |-----------------|-------------|--------|
 | name            | name of file | string |
@@ -219,6 +242,27 @@ in case of errors:
 ### unmanaged-files
 
 This schema holds information about the unmanaged files which have not been installed from a package but got created manually or by script.
+
+Example
+```json
+  "unmanaged_files": [
+    {
+      "name": "/boot/backup_mbr",
+      "type": "file",
+      "user": "root",
+      "group": "root",
+      "size": 512,
+      "mode": "644"
+    },
+    {
+      "name": "/boot/grub2/device.map",
+      "type": "file",
+      "user": "root",
+      "group": "root",
+      "size": 15,
+      "mode": "600"
+    }
+```
 
 | item | description | type   |
 |------|-------------|--------|
