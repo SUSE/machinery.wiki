@@ -378,6 +378,29 @@ Example:
 
 Similar as for users also group related information is stored in this scheme. The entries are simply the group name, a group password, the group id and users in it.
 
+Example:
+```json
+  "groups": [
+    {
+      "name": "+",
+      "password": "",
+      "gid": null,
+      "users": [
+
+      ]
+    },
+    {
+      "name": "audio",
+      "password": "x",
+      "gid": 17,
+      "users": [
+
+      ]
+    }
+]
+```
+
+
 | item     | description | type             |
 |----------|-------------|------------------|
 | name     | Group name  | string           |
