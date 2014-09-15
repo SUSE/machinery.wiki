@@ -20,4 +20,4 @@ There is some supplementary information for developers here:
 
 * [[Commit Guidelines]]
 * [[Licensing]]
-* [System-Description-Format][System format documentation]
+* [[System-Description-Format]]
