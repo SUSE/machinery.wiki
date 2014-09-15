@@ -81,7 +81,7 @@ For example the configuration files of the `config-files` scope are stored in
 the directory `config_files`. The config file from the example above is stored
 at `~/.machinery/mini/config_files/etc/ntp.conf`.
 
-### global schema
+### meta information
 
 The global schema contains a meta object that holds this information about the inspected system:
 
