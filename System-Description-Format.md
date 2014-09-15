@@ -387,6 +387,22 @@ Similar as for users also group related information is stored in this scheme. Th
 
 ### repositories
 
+Example:
+```json
+  "repositories": [
+    {
+      "alias": "SLE-12-SLP",
+      "name": "SLE-12-SLP",
+      "type": "yast2",
+      "url": "http://dist.suse.de/install/SLP/SLE-12-Server-Beta10/x86_64/DVD1/",
+      "enabled": true,
+      "autorefresh": false,
+      "gpgcheck": true,
+      "priority": 99
+    }
+  ]
+```
+
 Here all information for repositories configured in the inspected system get stored. The repo alias, it repo name, its url, type, if it is enabled and if autorefresh is on, if the gpg key is checked for it and the repository priority.
 
 | item        | description | type                |
