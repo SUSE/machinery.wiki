@@ -418,6 +418,28 @@ Here all information for repositories configured in the inspected system get sto
 
 ### packages
 
+Example:
+```json
+"packages": [
+    {
+      "name": "SUSEConnect",
+      "version": "0.2.4",
+      "release": "1.1",
+      "arch": "x86_64",
+      "vendor": "SUSE LLC <https://www.suse.com/>",
+      "checksum": "2883d8edd3743ca644f0c9c463686bd5"
+    },
+    {
+      "name": "SuSEfirewall2",
+      "version": "3.6.307",
+      "release": "1.2",
+      "arch": "noarch",
+      "vendor": "SUSE LLC <https://www.suse.com/>",
+      "checksum": "6a017ef4c19bee596efaf9a249291292"
+    }
+]
+```
+
 | item     | description | type    | required |   |
 |----------|-------------|---------|----------|---|
 | name     | Package name           | string  | x        |   |
@@ -452,6 +474,22 @@ Example:
 | vendor  | Pattern vendor            | string |
 
 ### services
+
+Examples:
+```json
+  "services": {
+    "init_system": "systemd",
+    "services": [
+      {
+        "name": "SuSEfirewall2.service",
+        "state": "disabled"
+      },
+      {
+        "name": "SuSEfirewall2_init.service",
+        "state": "disabled"
+      }
+]
+```
 
 | item        | description | type   | 
 |-------------|-------------|--------|
