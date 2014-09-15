@@ -143,6 +143,7 @@ Example:
       "group": "root",
       "mode": "600"
     }
+]
 ```
 | item            | description                          | type                       | 
 |-----------------|--------------------------------------|----------------------------|
@@ -184,6 +185,7 @@ in case of errors
 
 Here all information relating to managed files that got changed since they got installed is stored. It contains again the config file name, its orginating package and the package version. Beside that it gets stored if user, group, permissions or the file content was changed or if the file was deleted.
 
+Example
 ```json
 "changed_managed_files": [
     {
