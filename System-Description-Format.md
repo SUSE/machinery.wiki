@@ -1,18 +1,20 @@
 This is the documentation of the format Machinery uses to store system
-description.
+descriptions.
 
 ## Structure
 
-Machinery stores each system description in a directory which has the name of
-the description. In this directory the actual content of the description is
-stored. The description consists of a JSON file named `manifest.json` which
-contains all the primary data and meta data for the description. Each scope has
-its own section there. Some scopes have additional data stored as files in a
-subdirectory of the main system description directory. These subdirecories are
-named as the scopes.
+Machinery stores each system description in a directory. The name of the system
+description is used as name of the directory.
+The description consists of a JSON file named `manifest.json` which
+contains all the primary data and meta data of the description. The data is
+separated in scopes, which represent different areas of the system. Each scope
+has its own section in the JSON file. Some scopes have additional data stored as
+files in a
+subdirectory of the main system description directory. The names of the scopes
+are used as names of these subdirectories.
 
-By default all system descriptions are stored in the directory `~/.machinery`,
-where also the Machinery log file is written.
+By default all system descriptions are stored in the directory `~/.machinery`.
+The Machinery log file is also written to this directory.
 
 ## Manifest
 
@@ -81,7 +83,10 @@ For example the configuration files of the `config-files` scope are stored in
 the directory `config_files`. The config file from the example above is stored
 at `~/.machinery/mini/config_files/etc/ntp.conf`.
 
-### meta information
+The names of the scopes in the JSON use `_` as separator of words, while when
+specifying a scope name on the command line `-` is used as separator of words.
+
+### meta
 
 The global schema contains a meta object that holds this information about the inspected system:
 
@@ -104,14 +109,14 @@ Example:
 }
 ```
 
-| item            | description                          | type                       |
-|-----------------|--------------------------------------|----------------------------|
-| format_version  | version of used schema               | integer, minimum 1         |
-| modified        | last modification date for scope     | formated string (date)     |
-| hostname        | the hostname of the inspected system | formated string (hostname) |
+| item            | description                           | type                       |
+|-----------------|---------------------------------------|----------------------------|
+| format_version  | version of used schema                | integer, minimum 1         |
+| modified        | last modification date for scope      | string (date and time in ISO 8601 format)     |
+| hostname        | the host name of the inspected system | string |
 
 
-### config files
+### config-files
 
 The config file scheme contains entries for all information related to managed config files.
 
@@ -324,7 +329,7 @@ Example:
 | item         | description | type   |
 |--------------|-------------|--------|
 | name         | Operating system name | string |
-| version      | Operation system name | string |
+| version      | Operation system version | string |
 | architecture | Hardware architecture Operating system runs on | string |
 
 ### users
@@ -360,7 +365,7 @@ Example:
 | item               | description | type    |
 |--------------------|-------------|---------|
 | name               | Username    | string  |
-| password           | Password    | string  |
+| password           | Password hash   | string  |
 | uid                | User ID     | integer |
 | gid                | Group ID    | integer |
 | comment            | Some freeform comment | string |
@@ -376,7 +381,9 @@ Example:
 
 ### groups
 
-Similar as for users also group related information is stored in this scheme. The entries are simply the group name, a group password, the group id and users in it.
+Similar as for users also group related information is stored in this scheme.
+The entries are simply the group name, a group password, the group id and users
+in it.
 
 Example:
 ```json
@@ -404,7 +411,7 @@ Example:
 | item     | description | type             |
 |----------|-------------|------------------|
 | name     | Group name  | string           |
-| password | Group password | string           |
+| password | Group password hash | string           |
 | gid      | Group ID    | integer          |
 | users    | User ID     | array of strings |
 
@@ -463,14 +470,14 @@ Example:
 ]
 ```
 
-| item     | description | type    | required |   |
-|----------|-------------|---------|----------|---|
-| name     | Package name           | string  | x        |   |
-| version  | Package version            | string  | x        |   |
-| release  | Package release            | string  | x        |   |
-| arch     | Hardware architecture package runs on            | string  | x        |   |
-| vendor   | Package vendor            | string  | x        |   |
-| checksum | md5 checksum of package            | pattern | x        |   |
+| item     | description                           | type       |
+|----------|---------------------------------------|------------|
+| name     | Package name                          | string     |
+| version  | Package version                       | string     |
+| release  | Package release                       | string     |
+| arch     | Hardware architecture package runs on | string     |
+| vendor   | Package vendor                        | string     |
+| checksum | md5 checksum of package               | md5 string |
 
 
 ### patterns
@@ -490,11 +497,11 @@ Example:
     }
 ```
 
-| item    | description | type   | required |
-|---------|-------------|--------|----------|
-| name    | Pattern name            | string |
-| version | Pattern version            | string |
-| vendor  | Pattern vendor            | string |
+| item    | description     | type   |
+|---------|-----------------|--------|
+| name    | Pattern name    | string |
+| version | Pattern version | string |
+| vendor  | Pattern vendor  | string |
 
 ### services
 
@@ -517,7 +524,7 @@ Examples:
 | item        | description | type   | 
 |-------------|-------------|--------|
 | init_system |             | string | 
-| state       |             | array  | x
+| state       |             | array  |
 
 | item  | description | type   | 
 |-------|-------------|--------|
