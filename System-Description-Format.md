@@ -174,6 +174,14 @@ The items within the files array look like this:
 | package_name    | packagename config file comes from   | string                     | 
 | package_version | version of package                   | string                     | 
 
+
+in case of errors we also store those:
+
+| item            | description                          | type                       |
+|-----------------|--------------------------------------|----------------------------|
+| status          | error status                         | enum                       |
+| error_message   | the actual error message             | string                     |
+
 <br><br>
 ***Information for changed files***<br>
 If something got changed for a config file, the changes are stored within this scope as well, however it also is stored what is chnaged and how:
@@ -201,14 +209,6 @@ If the file was deleted, we only save this information:
 |-----------------|--------------------------------------|----------------------------|
 | changes         | what is changed                      | array (deleted)                     |
 
-
-<br><br>
-in case of errors we also store those:
-
-| item            | description                          | type                       |
-|-----------------|--------------------------------------|----------------------------|
-| status          | error status                         | enum                       |
-| error_message   | the actual error message             | string                     |
 
 ### changed-managed-files
 
