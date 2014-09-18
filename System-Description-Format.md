@@ -328,9 +328,9 @@ Example:
 
 | item         | description | type   |
 |--------------|-------------|--------|
-| name         | Operating system name | string |
-| version      | Operation system version | string |
-| architecture | Hardware architecture Operating system runs on | string |
+| name         | operating system name | string |
+| version      | operation system version | string |
+| architecture | hardware architecture the operating system runs on | string |
 
 ### users
 
@@ -364,15 +364,15 @@ Example:
 
 | item               | description | type    |
 |--------------------|-------------|---------|
-| name               | Username    | string  |
-| password           | Password hash   | string  |
-| uid                | User ID     | integer |
-| gid                | Group ID    | integer |
-| comment            | Some freeform comment | string |
-| home               | Location of users home directory | string  |
-| shell              | User login shell            | string  |
-| encrypted password | The password in encrypted format            | string  |
-| last_changed_state | The last password change            | integer |
+| name               | username    | string  |
+| password           | password hash   | string  |
+| uid                | user ID     | integer |
+| gid                | group ID    | integer |
+| comment            | some freeform comment | string |
+| home               | location of users home directory | string  |
+| shell              | user login shell            | string  |
+| encrypted password | the password in encrypted format            | string  |
+| last_changed_state | the last password change            | integer |
 | min_days           | minimum days until new password change            | integer |
 | max_days           | maximum days until new password            | integer |
 | warn_days          | how many days before password expiration user gets a warning            | integer |
@@ -410,10 +410,10 @@ Example:
 
 | item     | description | type             |
 |----------|-------------|------------------|
-| name     | Group name  | string           |
-| password | Group password hash | string           |
-| gid      | Group ID    | integer          |
-| users    | User ID     | array of strings |
+| name     | group name  | string           |
+| password | group password hash | string           |
+| gid      | group ID    | integer          |
+| users    | user ID     | array of strings |
 
 ### repositories
 
@@ -437,10 +437,10 @@ Here all information for repositories configured in the inspected system get sto
 
 | item        | description | type                |
 |-------------|-------------|---------------------|
-| alias       | Repo alias  | string              |
-| name        | Repository alias | string              |
-| type        | Repository type, e.g. yast2 | enum                |
-| url         | The Repository URL | uri formated string |
+| alias       | repo alias  | string              |
+| name        | repository alias | string              |
+| type        | repository type, e.g. yast2 | enum                |
+| url         | repository URL | uri formated string |
 | enabled     | 1 if the repository is enabled            | boolean             |
 | autorefresh | 1 if the repository gets refreshed automatically on every zypper run            | boolean             |
 | gpgcheck    | 1 if the key for the repository si checked            | boolean             |
@@ -472,11 +472,11 @@ Example:
 
 | item     | description                           | type       |
 |----------|---------------------------------------|------------|
-| name     | Package name                          | string     |
-| version  | Package version                       | string     |
-| release  | Package release                       | string     |
-| arch     | Hardware architecture package runs on | string     |
-| vendor   | Package vendor                        | string     |
+| name     | package name                          | string     |
+| version  | package version                       | string     |
+| release  | package release                       | string     |
+| arch     | hardware architecture package runs on | string     |
+| vendor   | package vendor                        | string     |
 | checksum | md5 checksum of package               | md5 string |
 
 
@@ -499,9 +499,9 @@ Example:
 
 | item    | description     | type   |
 |---------|-----------------|--------|
-| name    | Pattern name    | string |
-| version | Pattern version | string |
-| vendor  | Pattern vendor  | string |
+| name    | pattern name    | string |
+| version | pattern version | string |
+| vendor  | pattern vendor  | string |
 
 ### services
 
