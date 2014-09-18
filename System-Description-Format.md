@@ -239,10 +239,19 @@ Example
       "changes": [
         "deleted"
       ]
+    },
+    {
+       "name": "/etc/sshd/ssh_config",
+       package_name: "ssh",
+       package_version: "1.2.3-4",
+       status:           "error",
+       error_message:    "some error message that would appear"
     }
   ]
 }
 ```
+<br><br>
+***Common information for every file***
 The top level structure looks like this:
 
 | item            | description                          | type                       | 
@@ -258,11 +267,24 @@ The items within the files array look like this:
 | package name    | package name file originates from | string |
 | package_version | version of package | string |
 
+in case of errors we also store those:
+
+| item          | description | type   |
+|---------------|-------------|--------|
+| status        | error status | enum - (error) |
+| error_message | actual error message | string |
+
+<br><br>
+***Information for changed files***<br>
+If something got changed for a config file, the changes are stored within this scope as well, however it also is stored what is changed and how:
+
 | item   | description | type  | 
 |--------|-------------|-------|
-| status | the change status of the file | enum  |
+| status | the change status of the file | enum - (changed)  |
 
-when change is modification:
+<br><br>
+***Information on changed files - modification***<br>
+If the file got modified, the kind of modification gets stored:
 
 | item    | description | type           |
 |---------|-------------|----------------|
@@ -271,18 +293,15 @@ when change is modification:
 | user    | file owner | string         |
 | group   | file group | string         |
 
-when change is deletion:
+<br><br>
+***Information on changed files - deletion***<br>
+If the file was deleted, we only save this information:
 
 | item    | description | type  |
 |---------|-------------|-------|
 | changes | set to 'deletion' | array |
 
-in case of errors:
 
-| item          | description | type   |
-|---------------|-------------|--------|
-| status        | error status | enum  |
-| error_message | actual error message | string |
 
 ### unmanaged-files
 
