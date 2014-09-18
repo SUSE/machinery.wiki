@@ -184,7 +184,7 @@ in case of errors we also store those:
 
 <br><br>
 ***Information for changed files***<br>
-If something got changed for a config file, the changes are stored within this scope as well, however it also is stored what is chnaged and how:
+If something got changed for a config file, the changes are stored within this scope as well, however it also is stored what is changed and how:
 
 | item            | description                          | type                       | 
 |-----------------|--------------------------------------|----------------------------|
