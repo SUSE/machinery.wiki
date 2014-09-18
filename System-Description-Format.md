@@ -141,17 +141,20 @@ Example:
       "mode": "600"
     },
     {
-      "name": "/etc/default/grub",
-      "package_name": "grub2",
-      "package_version": "2.02~beta2",
+      "name": "/etc/cron.daily/mdadm",
+      "package_name": "mdadm",
+      "package_version": "3.3.1",
       "status": "changed",
       "changes": [
-        "mode",
-        "md5"
-      ],
-      "user": "root",
-      "group": "root",
-      "mode": "600"
+        "deleted"
+      ]
+    },
+    {
+       "name": "/etc/sshd/ssh_config",
+       package_name: "ssh",
+       package_version: "1.2.3-4",
+       status:           "error",
+       error_message:    "some error message that would appear"
     }
   ]
 }
