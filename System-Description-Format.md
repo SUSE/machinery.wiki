@@ -151,10 +151,10 @@ Example:
     },
     {
        "name": "/etc/sshd/ssh_config",
-       package_name: "ssh",
-       package_version: "1.2.3-4",
-       status:           "error",
-       error_message:    "some error message that would appear"
+       "package_name:" "ssh",
+       "package_version:" "1.2.3-4",
+       "status:"           "error",
+       "error_message:"    "some error message that would appear"
     }
   ]
 }
@@ -244,10 +244,10 @@ Example
     },
     {
        "name": "/etc/sshd/ssh_config",
-       package_name: "ssh",
-       package_version: "1.2.3-4",
-       status:           "error",
-       error_message:    "some error message that would appear"
+       "package_name:" "ssh",
+       "package_version:" "1.2.3-4",
+       "status:"          "error",
+       "error_message:"   "some error message that would appear"
     }
   ]
 }
