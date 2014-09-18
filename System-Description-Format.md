@@ -505,6 +505,16 @@ Example:
 
 ### services
 
+Information about service run configuation is stored in the service scope. There are two kind of init_systems possible: 
+  systemv - The traditional linux init system, services are started via scripts that get executed on bootup
+  systemd - A new init system that works with binary and handles inter service dependencies better for a faster startup. Read more about it on the [systemd homepage](http://www.freedesktop.org/wiki/Software/systemd/)
+
+For both a list of configured services with their state is saved. This state can be 
+  enabled - service gets started on boot
+  disabled - service is not started
+  static - service is enabled by other service depending on it
+  masked - service is disabled and can not even manually be started 
+
 Examples:
 ```json
   "services": {
@@ -512,7 +522,7 @@ Examples:
     "services": [
       {
         "name": "SuSEfirewall2.service",
-        "state": "disabled"
+        "state": "enabled"
       },
       {
         "name": "SuSEfirewall2_init.service",
@@ -524,7 +534,7 @@ Examples:
 | item        | description | type   | 
 |-------------|-------------|--------|
 | init_system |             | string | 
-| state       |             | array  |
+| services    |             | array  |
 
 | item  | description | type   | 
 |-------|-------------|--------|
