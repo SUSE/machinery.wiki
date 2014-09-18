@@ -176,14 +176,14 @@ If something got changed for a config file, the changes are stored within this s
 
 | item            | description                          | type                       | 
 |-----------------|--------------------------------------|----------------------------|
-| status          | the change status of the config file | enum                       | 
+| status          | the change status of the config file | enum - (changed)           | 
 
 And depending on the kind of change different data can be stored.
 For modified files
 
 | item            | description                          | type                       |
 |-----------------|--------------------------------------|----------------------------|
-| changes         | what is changed                      | array                      |
+| changes         | what is changed                      | array (at least one of: mode, md5, group, user,replaced)                     |
 | mode            | the permissions of the file          | string pattern             |
 | user            | the file owner                       | string                     |
 | group           | the group owning the file            | string                     |
@@ -193,7 +193,7 @@ for deleted files
 
 | item            | description                          | type                       |
 |-----------------|--------------------------------------|----------------------------|
-| changes         | what is changed                      | array                      |
+| changes         | what is changed                      | array (deleted)                     |
 
 in case of errors
 
