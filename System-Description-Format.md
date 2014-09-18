@@ -411,12 +411,12 @@ Example:
 | home               | location of users home directory | string  |
 | shell              | user login shell            | string  |
 | encrypted password | the password in encrypted format            | string  |
-| last_changed_state | the last password change            | integer |
-| min_days           | minimum days until new password change            | integer |
-| max_days           | maximum days until new password            | integer |
-| warn_days          | how many days before password expiration user gets a warning            | integer |
-| disable_days       | how many days after password expiration before account gets disabled           | integer |
-| disabled_data      | ???            | integer |
+| last_changed_state | days since jan 1, 1970 that password was last changed           | integer |
+| min_days           | days before password may be changed           | integer |
+| max_days           | days after which password must be changed            | integer |
+| warn_days          | days before password is to expire that user is warned            | integer |
+| disable_days       | days after password expires that account is disabled           | integer |
+| disabled_date      | days since Jan 1, 1970 that account is disabled          | integer |
 
 ### groups
 
