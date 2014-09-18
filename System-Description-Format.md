@@ -221,15 +221,17 @@ Example
 ```json
 "changed_managed_files": {
   "extracted": true,
-  "files": [
     {
-      "name": "/etc/cron.daily/logrotate",
-      "package_name": "logrotate",
-      "package_version": "3.8.7",
+      "name": "/etc/crontab",
+      "package_name": "cronie",
+      "package_version": "1.4.11",
       "status": "changed",
       "changes": [
-        "deleted"
-      ]
+        "md5"
+      ],
+      "user": "root",
+      "group": "root",
+      "mode": "600"
     },
     {
       "name": "/etc/cron.daily/mdadm",
