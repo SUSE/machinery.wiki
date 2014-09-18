@@ -175,7 +175,7 @@ The items within the files array look like this:
 | package_version | version of package                   | string                     | 
 
 
-***Information for changed files***
+***Information for changed files***<br>
 If something got changed for a config file, the changes are stored within this scope as well, however it also is stored what is chnaged and how:
 
 | item            | description                          | type                       | 
@@ -183,7 +183,7 @@ If something got changed for a config file, the changes are stored within this s
 | status          | the change status of the config file | enum - (changed)           | 
 
 
-***Information on changed files - modification***
+***Information on changed files - modification***<br>
 If the file got modified, the kind of modification gets stored:
 
 | item            | description                          | type                       |
@@ -194,12 +194,13 @@ If the file got modified, the kind of modification gets stored:
 | group           | the group owning the file            | string                     |
 
 
-***Information on changed files - deletion***
+***Information on changed files - deletion***<br>
 If the file was deleted, we only save this information:
 
 | item            | description                          | type                       |
 |-----------------|--------------------------------------|----------------------------|
 | changes         | what is changed                      | array (deleted)                     |
+
 
 
 in case of errors we also store those:
