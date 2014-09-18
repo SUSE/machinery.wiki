@@ -88,7 +88,7 @@ specifying a scope name on the command line `-` is used as separator of words.
 
 ### meta
 
-The global schema contains a meta object that holds this information about the inspected system:
+The global scope contains a meta object that holds this information about the inspected system:
 
 Example:
 ```json
@@ -118,7 +118,7 @@ Example:
 
 ### config-files
 
-The config file scheme contains entries for all information related to managed config files.
+The config file scope contains entries for all information related to managed config files.
 
 Example:
 ```json
@@ -156,7 +156,7 @@ Example:
 | package_name    | packagename config file comes from   | string                     | 
 | package_version | version of package                   | string                     | 
 
-If something got changed for a config file, the changes are stored within this scheme as well:
+If something got changed for a config file, the changes are stored within this scope as well:
 
 | item            | description                          | type                       | 
 |-----------------|--------------------------------------|----------------------------|
@@ -248,7 +248,7 @@ in case of errors:
 
 ### unmanaged-files
 
-This schema holds information about the unmanaged files which have not been installed from a package but got created manually or by script.
+This scope holds information about the unmanaged files which have not been installed from a package but got created manually or by script.
 
 Example
 ```json
@@ -314,7 +314,7 @@ when the extracted file is a link:
 
 ### os
 
-This schema contains entries for the OS name, its version and the architecture.
+This scope contains entries for the OS name, its version and the architecture.
 
 Example:
 
@@ -334,7 +334,7 @@ Example:
 
 ### users
 
-The users schema stores all user related information.
+The users scope stores all user related information.
 
 Example:
 ```json
@@ -381,7 +381,7 @@ Example:
 
 ### groups
 
-Similar as for users also group related information is stored in this scheme.
+Similar as for users also group related information is stored in the group scope.
 The entries are simply the group name, a group password, the group id and users
 in it.
 
