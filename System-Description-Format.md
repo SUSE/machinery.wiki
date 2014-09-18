@@ -157,6 +157,8 @@ Example:
 }
 ```
 
+***Common information for every file***
+
 The top level structure looks like this:
 
 | item            | description                          | type                       | 
@@ -172,14 +174,17 @@ The items within the files array look like this:
 | package_name    | packagename config file comes from   | string                     | 
 | package_version | version of package                   | string                     | 
 
-If something got changed for a config file, the changes are stored within this scope as well:
+
+***Information for changed files***
+If something got changed for a config file, the changes are stored within this scope as well, however it also is stored what is chnaged and how:
 
 | item            | description                          | type                       | 
 |-----------------|--------------------------------------|----------------------------|
 | status          | the change status of the config file | enum - (changed)           | 
 
-And depending on the kind of change different data can be stored.
-For modified files
+
+***Information on changed files - modification***
+If the file got modified, the kind of modification gets stored:
 
 | item            | description                          | type                       |
 |-----------------|--------------------------------------|----------------------------|
@@ -189,13 +194,15 @@ For modified files
 | group           | the group owning the file            | string                     |
 
 
-for deleted files
+***Information on changed files - deletion***
+If the file was deleted, we only save this information:
 
 | item            | description                          | type                       |
 |-----------------|--------------------------------------|----------------------------|
 | changes         | what is changed                      | array (deleted)                     |
 
-in case of errors
+
+in case of errors we also store those:
 
 | item            | description                          | type                       |
 |-----------------|--------------------------------------|----------------------------|
