@@ -182,7 +182,7 @@ in case of errors we also store those:
 
 | item            | description                          | type                       |
 |-----------------|--------------------------------------|----------------------------|
-| status          | error status                         | enum                       |
+| status          | set to "error"                         | enum                       |
 | error_message   | the actual error message             | string                     |
 
 <br><br>
@@ -191,7 +191,7 @@ If something got changed for a config file, the changes are stored within this s
 
 | item            | description                          | type                       | 
 |-----------------|--------------------------------------|----------------------------|
-| status          | the change status of the config file | enum - (changed)           | 
+| status          | set to "changed" | enum - (changed)           | 
 
 <br><br>
 ***Information on changed files - modification***<br>
@@ -282,7 +282,7 @@ If something got changed for a config file, the changes are stored within this s
 
 | item   | description | type  | 
 |--------|-------------|-------|
-| status | the change status of the file | enum - (changed)  |
+| status | set to "changed" | enum - (changed)  |
 
 <br><br>
 ***Information on changed files - modification***<br>
@@ -290,7 +290,7 @@ If the file got modified, the kind of modification gets stored:
 
 | item    | description | type           |
 |---------|-------------|----------------|
-| changes | what is changed | array          |
+| changes | what is changed | array (at least one of: mode, md5, group, user,replaced)         |
 | mode    | file permissions | string pattern |
 | user    | file owner | string         |
 | group   | file group | string         |
@@ -301,7 +301,7 @@ If the file was deleted, we only save this information:
 
 | item    | description | type  |
 |---------|-------------|-------|
-| changes | set to 'deletion' | array |
+| changes | set to 'deleted' | array |
 
 
 
