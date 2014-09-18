@@ -374,10 +374,10 @@ Example:
 | encrypted password | The password in encrypted format            | string  |
 | last_changed_state | The last password change            | integer |
 | min_days           | minimum days until new password change            | integer |
-| max_days           | maximum day until new password            | integer |
-| warn_days          |             | integer |
-| disable_days       |             | integer |
-| disabled_data      |             | integer |
+| max_days           | maximum days until new password            | integer |
+| warn_days          | how many days before password expiration user gets a warning            | integer |
+| disable_days       | how many days after password expiration before account gets disabled           | integer |
+| disabled_data      | ???            | integer |
 
 ### groups
 
@@ -441,10 +441,10 @@ Here all information for repositories configured in the inspected system get sto
 | name        | Repository alias | string              |
 | type        | Repository type, e.g. yast2 | enum                |
 | url         | The Repository URL | uri formated string |
-| enabled     |             | boolean             |
-| autorefresh |             | boolean             |
-| gpgcheck    |             | boolean             |
-| priority    |             | integer             |
+| enabled     | 1 if the repository is enabled            | boolean             |
+| autorefresh | 1 if the repository gets refreshed automatically on every zypper run            | boolean             |
+| gpgcheck    | 1 if the key for the repository si checked            | boolean             |
+| priority    | repo priority - defines in which order repositories are used            | integer             |
 
 ### packages
 
@@ -533,15 +533,15 @@ Examples:
 ]
 ```
 
-| item        | description | type   | 
-|-------------|-------------|--------|
-| init_system |             | string | 
-| services    |             | array  |
+| item        | description          | type   | 
+|-------------|----------------------|--------|
+| init_system | the init system used | string | 
+| services    | list of services     | array  |
 
-| item  | description | type   | 
-|-------|-------------|--------|
-| name  |             | string | 
-| state |             | array  | 
+| item  | description  | type   | 
+|-------|--------------|--------|
+| name  | service name | string | 
+| state | service state| array  | 
 
 ## Versioning
 
