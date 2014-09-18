@@ -41,22 +41,25 @@ A simplified example of the manifest can look like this:
       "version": "1.9.16"
     }
   ],
-  "config_files": [
-    {
-      "name": "/etc/ntp.conf",
-      "package_name": "ntp",
-      "package_version": "4.2.6p5",
-      "status": "changed",
-      "changes": [
-        "md5"
-      ],
-      "user": "root",
-      "group": "ntp",
-      "mode": "640"
-    }
-  ],
+  "config_files": {
+    "extracted": true,
+    "files": [
+      {
+        "name": "/etc/ntp.conf",
+        "package_name": "ntp",
+        "package_version": "4.2.6p5",
+        "status": "changed",
+        "changes": [
+          "md5"
+        ],
+        "user": "root",
+        "group": "ntp",
+        "mode": "640"
+      }
+    ]
+  },
   "meta": {
-    "format_version": 1,
+    "format_version": 2,
     "os": {
       "modified": "2014-08-22T14:34:59Z",
       "hostname": "host.example.org"
@@ -93,7 +96,7 @@ The global scope contains a meta object that holds this information about the in
 Example:
 ```json
 "meta": {
-    "format_version": 1,
+    "format_version": 2,
     "services": {
       "modified": "2014-09-09T08:27:51Z",
       "hostname": "192.168.121.109"
@@ -122,7 +125,9 @@ The config file scope contains entries for all information related to managed co
 
 Example:
 ```json
-"config_files": [
+"config_files": {
+  "extracted": true,
+  "files": [
     {
       "name": "/etc/crontab",
       "package_name": "cronie",
@@ -148,8 +153,19 @@ Example:
       "group": "root",
       "mode": "600"
     }
-]
+  ]
+}
 ```
+
+The top level structure looks like this:
+
+| item            | description                          | type                       | 
+|-----------------|--------------------------------------|----------------------------|
+| extracted       | tells whether the files were extracted or not | boolean           | 
+| files           | the list of config files             | array                      | 
+
+The items within the files array look like this:
+
 | item            | description                          | type                       | 
 |-----------------|--------------------------------------|----------------------------|
 | name            | config filename                      | string                     | 
@@ -192,7 +208,9 @@ Here all information relating to managed files that got changed since they got i
 
 Example
 ```json
-"changed_managed_files": [
+"changed_managed_files": {
+  "extracted": true,
+  "files": [
     {
       "name": "/etc/cron.daily/logrotate",
       "package_name": "logrotate",
@@ -211,8 +229,17 @@ Example
         "deleted"
       ]
     }
-]
+  ]
+}
 ```
+The top level structure looks like this:
+
+| item            | description                          | type                       | 
+|-----------------|--------------------------------------|----------------------------|
+| extracted       | tells whether the files were extracted or not | boolean           | 
+| files           | the list of changed managed files    | array                      | 
+
+The items within the files array look like this:
 
 | item            | description | type   |
 |-----------------|-------------|--------|
@@ -252,24 +279,36 @@ This scope holds information about the unmanaged files which have not been insta
 
 Example
 ```json
-  "unmanaged_files": [
-    {
-      "name": "/boot/backup_mbr",
-      "type": "file",
-      "user": "root",
-      "group": "root",
-      "size": 512,
-      "mode": "644"
-    },
-    {
-      "name": "/boot/grub2/device.map",
-      "type": "file",
-      "user": "root",
-      "group": "root",
-      "size": 15,
-      "mode": "600"
-    }
+  "unmanaged_files": {
+    "extracted": true,
+    "files": [
+      {
+        "name": "/boot/backup_mbr",
+        "type": "file",
+        "user": "root",
+        "group": "root",
+        "size": 512,
+        "mode": "644"
+      },
+      {
+        "name": "/boot/grub2/device.map",
+        "type": "file",
+        "user": "root",
+        "group": "root",
+        "size": 15,
+        "mode": "600"
+      }
+    ]
+  }
 ```
+The top level structure looks like this:
+
+| item            | description                          | type                       | 
+|-----------------|--------------------------------------|----------------------------|
+| extracted       | tells whether the files were extracted or not | boolean           | 
+| files           | the list of unmanaged files             | array                      | 
+
+The items within the files array look like this:
 
 | item | description | type   |
 |------|-------------|--------|
