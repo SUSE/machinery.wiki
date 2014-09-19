@@ -93,7 +93,7 @@ specifying a scope name on the command line `-` is used as separator of words.
 
 The global scope contains a meta object that holds this information about the inspected system:
 
-Example:
+JSON Example:
 ```json
 "meta": {
     "format_version": 2,
@@ -140,7 +140,7 @@ config_files/
 ```
 
 
-Example:
+JSON Example:
 ```json
 "config_files": {
   "extracted": true,
@@ -249,7 +249,7 @@ changed_managed_files/
                     └── COPYING
 ```
 
-Example
+JSON Example
 ```json
 "changed_managed_files": {
   "extracted": true,
@@ -396,7 +396,7 @@ unmanaged_files/
             └── news.tgz
 ```
 
-Example
+JSON Example
 ```json
   "unmanaged_files": {
     "extracted": true,
@@ -474,7 +474,7 @@ when the extracted file is a link:
 
 This scope contains entries for the OS name, its version and the architecture.
 
-Example:
+JSON Example:
 
 ```json
   "os": {
@@ -494,7 +494,7 @@ Example:
 
 The users scope stores all user related information.
 
-Example:
+JSON Example:
 ```json
 "users": [
     {
@@ -543,7 +543,7 @@ Similar as for users also group related information is stored in the group scope
 The entries are simply the group name, a group password, the group id and users
 in it.
 
-Example:
+JSON Example:
 ```json
   "groups": [
     {
@@ -575,7 +575,7 @@ Example:
 
 ### repositories
 
-Example:
+JSON Example:
 ```json
   "repositories": [
     {
@@ -606,7 +606,7 @@ Here all information for repositories configured in the inspected system get sto
 
 ### packages
 
-Example:
+JSON Example:
 ```json
 "packages": [
     {
@@ -640,7 +640,7 @@ Example:
 
 ### patterns
 
-Example:
+JSON Example:
 ```json
   "patterns": [
     {
@@ -675,7 +675,7 @@ For systemd there are two additional states defined:
 * static - service is enabled by other service depending on it
 * masked - service is disabled and can not even manually be started 
 
-Examples:
+JSON Example:
 ```json
   "services": {
     "init_system": "systemd",
