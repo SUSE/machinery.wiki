@@ -219,12 +219,12 @@ Here all information relating to managed files that got changed since they got i
 
 If the --extract-files option is used, all files also get copied from the inspected machine into ~/.machinery/<hostname>/changed_managed_files. The directory structure of the files and directorys is identical to the one they had on the inspected system:
 <br>
-changed_managed_files/
-└── usr
-    └── share
-        └── bash
-            └── helpfiles
-                └── read
+changed_managed_files/<br>
+└── usr<br>
+    └── share<br>
+        └── bash<br>
+            └── helpfiles<br>
+                └── read<br>
 <br>
 
 Example
