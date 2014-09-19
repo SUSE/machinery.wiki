@@ -218,14 +218,14 @@ If the file was deleted, we only save this information:
 Here all information relating to managed files that got changed since they got installed is stored. It contains again the config file name, its orginating package and the package version. Beside that it gets stored if user, group, permissions or the file content was changed or if the file was deleted.
 
 If the --extract-files option is used, all files also get copied from the inspected machine into ~/.machinery/<hostname>/changed_managed_files. The directory structure of the files and directorys is identical to the one they had on the inspected system:
-<br>
-changed_managed_files/<br>
-└── usr<br>
-    └── share<br>
-        └── bash<br>
-            └── helpfiles<br>
-                └── read<br>
-<br>
+```
+changed_managed_files/
+└── usr
+    └── share
+        └── bash
+            └── helpfiles
+                └── read
+```
 
 Example
 ```json
