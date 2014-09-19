@@ -339,7 +339,62 @@ If the file was deleted, we only save this information:
 
 ### unmanaged-files
 
-This scope holds information about the unmanaged files which have not been installed from a package but got created manually or by script.
+This scope holds information about the unmanaged files which have not been installed from a package but got created manually or by script. If the --extract-files option is uses all unmanaged files are extracted and saved under ~/.machinery/<hostname>/unmanaged_files/ as one tgz archive containing all managed files and as directory structure under ~/.machinery/<hostname>/unmanaged_files/trees where files are packaged and compressed in the tgz format while the directory structure is kept identical to the inspected system:
+
+```
+unmanaged_files/
+├── files.tgz
+└── trees
+    ├── boot
+    │   └── grub2
+    │       ├── fonts.tgz
+    │       ├── i386-pc.tgz
+    │       └── locale.tgz
+    ├── etc
+    │   ├── iscsi.tgz
+    │   ├── systemd
+    │   │   └── system
+    │   │       ├── default.target.wants.tgz
+    │   │       ├── getty.target.wants.tgz
+    │   │       ├── multi-user.target.wants.tgz
+    │   │       ├── network-online.target.wants.tgz
+    │   │       ├── system-update.target.wants.tgz
+    │   │       ├── wickedd.service.wants.tgz
+    │   │       └── wicked.service.wants.tgz
+    │   ├── yaddayadda.tgz
+    │   └── YaST2
+    │       └── licenses.tgz
+    ├── home
+    │   └── vagrant.tgz
+    ├── root
+    │   └── inst-sys.tgz
+    ├── srv
+    │   └── www
+    │       └── htdocs
+    │           └── test.tgz
+    ├── usr
+    │   └── local
+    │       └── magicapp.tgz
+    ├── vagrant.tgz
+    └── var
+        ├── adm
+        │   ├── mount.tgz
+        │   ├── netconfig.tgz
+        │   └── SuSEconfig.tgz
+        ├── cache
+        │   └── zypp
+        │       ├── packages.tgz
+        │       ├── raw.tgz
+        │       └── solv.tgz
+        ├── lib
+        │   ├── dhcpcd.tgz
+        │   ├── hardware
+        │   │   └── unique-keys.tgz
+        │   └── YaST2
+        │       └── backup_boot_sectors.tgz
+        └── log
+            └── news.tgz
+```
 
 Example
 ```json
