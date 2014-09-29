@@ -1,4 +1,4 @@
-[[_TOC_]]
+__TOC__
 
 This is the documentation of the format Machinery uses to store system
 descriptions.
