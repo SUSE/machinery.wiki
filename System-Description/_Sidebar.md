@@ -5,7 +5,7 @@
 * [[Installation]]
 * [[Documentation]]
 * [[System Description Format]]
-** [[System Description Format#config-files]]
+** [[config-files|System Description Format#config-files]]
 
 ## Contributing to Machinery
 
