@@ -1,5 +1,4 @@
-__TOC__
-[[https://github.com/SUSE/machinery/wiki/System_Description/System-Description-Format]]
+
 
 This is the documentation of the format Machinery uses to store system
 descriptions.
