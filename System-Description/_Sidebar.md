@@ -4,7 +4,7 @@
 
 * [[Installation]]
 * [[Documentation]]
-* [[System_Description/System Description Format]]
+* [[System Description Format]]
 
 ## Contributing to Machinery
 
