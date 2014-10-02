@@ -1,5 +1,5 @@
 __TOC__
-[[https://github.com/SUSE/machinery/wiki/System-Description/test]]
+[[https://github.com/SUSE/machinery/wiki/System/test]]
 
 This is the documentation of the format Machinery uses to store system
 descriptions.
