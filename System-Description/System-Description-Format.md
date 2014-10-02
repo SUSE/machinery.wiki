@@ -713,6 +713,6 @@ Older versions of the format will transparently be upgraded and read by newer
 version of Machinery.
 
 ## Version history
-
-**Version 1** Initial version
-**Version 2** Schema version 2 introduces an "extracted" flag for the config_files, changed_managed_files and unmanaged_files scope, indicating whether the files were extracted or not.
+<br>
+**Version 1** Initial version<br>
+**Version 2** Schema version 2 introduces an "extracted" flag for the config_files, changed_managed_files and unmanaged_files scope, indicating whether the files were extracted or not.<br>
