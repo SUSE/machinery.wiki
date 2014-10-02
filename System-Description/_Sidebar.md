@@ -5,7 +5,6 @@
 * [[Installation]]
 * [[Documentation]]
 * [[System_Description/System Description Format]]
-** [[System_Description/System Description Format#Structure]]
 
 ## Contributing to Machinery
 
