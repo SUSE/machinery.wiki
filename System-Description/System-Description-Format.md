@@ -1,5 +1,3 @@
-[TOC]
-
 This is the documentation of the format Machinery uses to store system
 descriptions.
 
