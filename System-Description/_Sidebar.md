@@ -16,4 +16,4 @@
 * [[patterns|System Description Format#patterns]]
 * [[services|System Description Format#services]]
 * [[Versioning|System Description Format#Versioning]]
-* [[Version History|System Description Format#Version History]]
+* [[Version History|System Description Format#version-history]]
