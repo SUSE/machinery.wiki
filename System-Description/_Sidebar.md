@@ -5,7 +5,7 @@
 * [[Installation]]
 * [[Documentation]]
 * [[System Description Format]]
-* * [[Structure|System Description Format#structure]]
+** [[Structure|System Description Format#structure]]
 * * [[Manifest|System Description Format#manifest]]
 * * [[Scopes|System Description Format#scopes]]
 * * [[meta|System Description Format#meta]]
