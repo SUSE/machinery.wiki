@@ -714,7 +714,7 @@ version of Machinery.
 
 ## Version history
 <br>
-**Version 1:**<br>
+**1.0**<br>
 Initial version<br>
-**Version 2"**<br>
+**2.0**<br>
 Schema version 2 introduces an "extracted" flag for the config_files, changed_managed_files and unmanaged_files scope, indicating whether the files were extracted or not.<br>
