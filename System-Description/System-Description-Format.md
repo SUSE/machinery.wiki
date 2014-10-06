@@ -122,7 +122,7 @@ JSON Example:
 ### config-files
 
 The config file scope contains entries for all information related to managed config files.
-If the --extract-files option is used, all files also get copied from the inspected machine into ~/.machinery/<hostname>/config_files. The directory structure of the files and directories is identical to the one they had on the inspected system:
+If the `--extract-files` option is used, all files also get copied from the inspected machine into `~/.machinery/<hostname>/config_files`. The directory structure of the files and directories is identical to the one they had on the inspected system, e.g.:
 
 ```
 config_files/
@@ -234,9 +234,9 @@ If the file was deleted, we only save this information:
 
 Here all information relating to managed files that got changed since they got installed is stored. It contains again the config file name, its orginating package and the package version. Beside that it gets stored if user, group, permissions or the file content was changed or if the file was deleted.
 
-If the --extract-files option is used, all files also get copied from the inspected machine into ~/.machinery/<hostname>/changed_managed_files. The directory structure of the files and directories is identical to the one they had on the inspected system:
-```
+If the `--extract-files` option is used, all files also get copied from the inspected machine into `~/.machinery/<hostname>/changed_managed_files`. The directory structure of the files and directories is identical to the one they had on the inspected system:
 
+```
 changed_managed_files/
 └── usr
     └── share
@@ -339,8 +339,9 @@ If the file was deleted, we only save this information:
 
 ### unmanaged-files
 
-This scope holds information about the unmanaged files which have not been installed from a package but got created manually or by script. If the --extract-files option is uses all unmanaged files are extracted and saved under ~/.machinery/<hostname>/unmanaged_files/ as one tgz archive containing all managed files and as directory structure under ~/.machinery/<hostname>/unmanaged_files/trees where files are packaged and compressed in the tgz format while the directory structure is kept identical to the inspected system:
+This scope holds information about the unmanaged files which have not been installed from a package but got created manually or by script. If the `--extract-files` option is uses all unmanaged files are extracted and saved under `~/.machinery/<hostname>/unmanaged_files/`. Unmanaged trees are stored under `~/.machinery/<hostname>/unmanaged_files/trees` as compressed tar archives. The directory structure is kept identical to the inspected system. Unmanaged files which do not belong to an unmanaged tree are all stored in one compressed tar archive in the `file.tgz` file.
 
+Example of the file structure:
 ```
 unmanaged_files/
 ├── files.tgz
@@ -396,7 +397,7 @@ unmanaged_files/
             └── news.tgz
 ```
 
-JSON Example
+JSON Example:
 ```json
   "unmanaged_files": {
     "extracted": true,
@@ -420,6 +421,7 @@ JSON Example
     ]
   }
 ```
+
 The top level structure looks like this:
 
 | item            | description                          | type                       | 
