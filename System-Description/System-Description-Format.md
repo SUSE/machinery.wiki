@@ -715,8 +715,11 @@ Older versions of the format will transparently be upgraded and read by newer
 version of Machinery.
 
 ## Version history
-<br>
-**1.0**<br>
-Initial version<br>
-**2.0**<br>
-Schema version 2 introduces an "extracted" flag for the [[config-files|System Description Format#config-files]], [[changed-managed-files|System Description Format#changed-managed-files]] and [[unmanaged-files|System Description Format#unmanaged-files]], indicating whether the files were extracted or not.<br>
+
+### 1
+
+Initial version
+
+### 2
+
+Schema version 2 introduces an "extracted" flag for the [[config-files|System Description Format#config-files]], [[changed-managed-files|System Description Format#changed-managed-files]] and [[unmanaged-files|System Description Format#unmanaged-files]], indicating whether the files were extracted or not.
