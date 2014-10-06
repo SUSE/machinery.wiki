@@ -176,8 +176,8 @@ JSON Example:
   ]
 }
 ```
-<br><br>
-***Common information for every file***
+
+#### Common information for every file
 
 The top level structure looks like this:
 
@@ -202,16 +202,16 @@ in case of errors we also store those:
 | status          | set to "error"                         | enum                       |
 | error_message   | the actual error message             | string                     |
 
-<br><br>
-***Information for changed files***<br>
+#### Information for changed files
+
 If something got changed for a config file, the changes are stored within this scope as well, however it also is stored what is changed and how:
 
 | item            | description                          | type                       | 
 |-----------------|--------------------------------------|----------------------------|
 | status          | set to "changed" | enum - (changed)           | 
 
-<br><br>
-***Information on changed files - modification***<br>
+#### Information on changed files - modification
+
 If the file got modified, the kind of modification gets stored:
 
 | item            | description                          | type                       |
@@ -221,8 +221,8 @@ If the file got modified, the kind of modification gets stored:
 | user            | the file owner                       | string                     |
 | group           | the group owning the file            | string                     |
 
-<br><br>
-***Information on changed files - deletion***<br>
+#### Information on changed files - deletion
+
 If the file was deleted, we only save this information:
 
 | item            | description                          | type                       |
@@ -284,8 +284,9 @@ JSON Example
   ]
 }
 ```
-<br><br>
-***Common information for every file***
+
+#### Common information for every file
+
 The top level structure looks like this:
 
 | item            | description                          | type                       | 
@@ -308,16 +309,16 @@ in case of errors we also store those:
 | status        | error status | enum - (error) |
 | error_message | actual error message | string |
 
-<br><br>
-***Information for changed files***<br>
+#### Information for changed files
+
 If something got changed for a config file, the changes are stored within this scope as well, however it also is stored what is changed and how:
 
 | item   | description | type  | 
 |--------|-------------|-------|
 | status | set to "changed" | enum - (changed)  |
 
-<br><br>
-***Information on changed files - modification***<br>
+#### Information on changed files - modification
+
 If the file got modified, the kind of modification gets stored:
 
 | item    | description | type           |
@@ -327,8 +328,8 @@ If the file got modified, the kind of modification gets stored:
 | user    | file owner | string         |
 | group   | file group | string         |
 
-<br><br>
-***Information on changed files - deletion***<br>
+#### Information on changed files - deletion
+
 If the file was deleted, we only save this information:
 
 | item    | description | type  |
@@ -665,15 +666,18 @@ JSON Example:
 
 ### services
 
-Information about service run configuation is stored in the service scope. There are two kind of init_systems possible:<br>
+Information about service run configuation is stored in the service scope. There are two kind of init_systems possible:
+
 * systemv - The traditional linux init system, services are started via scripts that get executed on bootup
 * systemd - A new init system that works with binary and handles inter service dependencies better for a faster startup. Read more about it on the [systemd homepage](http://www.freedesktop.org/wiki/Software/systemd/)
 
-For both a list of configured services with their state is saved. This state can be <br>
+For both a list of configured services with their state is saved. This state can be:
+
 * enabled - service gets started on boot
 * disabled - service is not started
 
 For systemd there are two additional states defined:
+
 * static - service is enabled by other service depending on it
 * masked - service is disabled and can not even manually be started 
 
