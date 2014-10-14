@@ -253,6 +253,7 @@ JSON Example
 ```json
 "changed_managed_files": {
   "extracted": true,
+  "files": [
     {
       "name": "/etc/crontab",
       "package_name": "cronie",
