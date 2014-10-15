@@ -728,3 +728,8 @@ Initial version
 ### 2
 
 Schema version 2 introduces an "extracted" flag for the [[config-files|System Description Format#config-files]], [[changed-managed-files|System Description Format#changed-managed-files]] and [[unmanaged-files|System Description Format#unmanaged-files]], indicating whether the files were extracted or not.
+
+It also introduces a "remote_dir" type for the unmanaged_files scope indicating that the directory is a remote mount point and that the content is not checked or extracted.
+
+Add the missing GID key for NIS placeholder entries in groups.
+
