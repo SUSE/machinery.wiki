@@ -341,7 +341,7 @@ If the file was deleted, we only save this information:
 
 ### unmanaged-files
 
-This scope holds information about the unmanaged files which have not been installed from a package but got created manually or by script. If the `--extract-files` option is uses all unmanaged files are extracted and saved under `~/.machinery/<hostname>/unmanaged_files/`. Unmanaged trees are stored under `~/.machinery/<hostname>/unmanaged_files/trees` as compressed tar archives. The directory structure is kept identical to the inspected system. Unmanaged files which do not belong to an unmanaged tree are all stored in one compressed tar archive in the `file.tgz` file.
+This scope holds information about the unmanaged files which have not been installed from a package but got created manually or by script. If the `--extract-files` option is used all unmanaged files are extracted and saved under `~/.machinery/<hostname>/unmanaged_files/`. Unmanaged trees are stored under `~/.machinery/<hostname>/unmanaged_files/trees` as compressed tar archives. The directory structure is kept identical to the inspected system. Unmanaged files which do not belong to an unmanaged tree are all stored in one compressed tar archive in the `file.tgz` file.
 
 Example of the file structure:
 ```
@@ -441,7 +441,7 @@ When files are not extracted only the name and the type is saved:
 
 | item | description | type |
 |------|-------------|------|
-| type | filetype - dir, file or link | enum |
+| type | filetype - dir, remote_dir, file or link | enum |
 
 When files get extracted however, we save much more information on them, for all we save:
 
