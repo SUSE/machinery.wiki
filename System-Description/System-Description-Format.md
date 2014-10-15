@@ -719,17 +719,17 @@ versions of Machinery can not read the new version of the format anymore.
 Older versions of the format will transparently be upgraded and read by newer
 version of Machinery.
 
-## Version history
+## History
 
-### 1
+### Version 1
 
-Initial version
+* Initial version
 
-### 2
+### Version 2
 
-Schema version 2 introduces an "extracted" flag for the [[config-files|System Description Format#config-files]], [[changed-managed-files|System Description Format#changed-managed-files]] and [[unmanaged-files|System Description Format#unmanaged-files]], indicating whether the files were extracted or not.
+* Schema version 2 introduces an "extracted" flag for the [[config-files|System Description Format#config-  files]], [[changed-managed-files|System Description Format#changed-managed-files]] and [[unmanaged-files|System Description Format#unmanaged-files]], indicating whether the files were extracted or not.
 
-It also introduces a "remote_dir" type for the unmanaged_files scope indicating that the directory is a remote mount point and that the content is not checked or extracted.
+* It also introduces a "remote_dir" type for the unmanaged_files scope indicating that the directory is a remote mount point and that the content is not checked or extracted.
 
-Add the missing GID key for NIS placeholder entries in groups.
+* Add the missing GID key for NIS placeholder entries in groups.
 
