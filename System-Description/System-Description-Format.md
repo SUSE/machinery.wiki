@@ -217,7 +217,7 @@ If the file got modified, the kind of modification gets stored:
 | item            | description                          | type                       |
 |-----------------|--------------------------------------|----------------------------|
 | changes         | what is changed                      | array (at least one of: mode, md5, group, user,replaced)                     |
-| mode            | the permissions of the file          | string pattern             |
+| mode            | the permissions of the file          | string pattern (octal permission bits) |
 | user            | the file owner                       | string                     |
 | group           | the group owning the file            | string                     |
 
@@ -325,7 +325,7 @@ If the file got modified, the kind of modification gets stored:
 | item    | description | type           |
 |---------|-------------|----------------|
 | changes | what is changed | array (at least one of: mode, md5, group, user,replaced)         |
-| mode    | file permissions | string pattern |
+| mode    | file permissions | string pattern (octal permission bits) |
 | user    | file owner | string         |
 | group   | file group | string         |
 
@@ -457,7 +457,7 @@ when extracted file type is file:
 |------|-------------|----------------|
 | type | filetype - file | enum           |
 | size | file size | integer        |
-| mode | file permission | string pattern |
+| mode | file permission | string pattern (octal permission bits) |
 
 when extracted file is a directory:
 
@@ -465,7 +465,7 @@ when extracted file is a directory:
 |-------|-------------|----------------|
 | type  | filetype - dir           | enum           |
 | size  | file size            | integer        |
-| mode  | file permissions            | string pattern |
+| mode  | file permissions            | string pattern (octal permission bits) |
 | files | files inside the directory            | integer        |
 
 when the extracted file is a link:
