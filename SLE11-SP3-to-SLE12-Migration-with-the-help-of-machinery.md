@@ -21,5 +21,7 @@ A sample walk through an update of a SLE11 SP3 system with apache serving some s
 3. reinspect the now upgraded SLE12 system<br>
     ```./bin/machinery inspect -x $host```
 
+4. compare the two data from both inspections to see the changes that were made to the system by the upgrade
+
 
 
