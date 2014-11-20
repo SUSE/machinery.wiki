@@ -1,0 +1,24 @@
+# Howto upgrade a SLE11 SP3 system to SLE12 with help of machinery
+
+A sample walk through an update of a SLE11 SP3 system with apache serving some static page to a SLE12 system while retaining the webserver functionality.
+
+Requirements:
+
+* a sle11 sp3 system running apache and serving at least one static page
+* a different system running machinery
+
+Steps:
+
+# inspect the SLE11 SP3 system
+```./bin/machinery inspect -x $host```
+
+# upgrade the sle11 sp3 system
+* boot from DVD (or other source) into the sle12 installer
+* select 'upgrade system'
+* follow the system upgrade dialogues
+
+# reinspect the now upgraded SLE12 system
+```./bin/machinery inspect -x $host```
+
+
+
