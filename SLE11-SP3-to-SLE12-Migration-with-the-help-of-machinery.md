@@ -2,12 +2,13 @@
 
 A sample walk through an update of a SLE11 SP3 system with apache serving some static page to a SLE12 system while retaining the webserver functionality.
 
-Requirements:
+**Requirements:
 
-* a sle11 sp3 system running apache and serving at least one static page
+* a SLE11 SP3 system running apache and serving at least one static page
+* a SLE12 medium, e.g. a DVD
 * a different system running machinery
 
-Steps:
+**Steps:
 
 1. inspect the SLE11 SP3 system<br>
     ```./bin/machinery inspect -x $host```
