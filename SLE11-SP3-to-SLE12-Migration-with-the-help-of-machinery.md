@@ -9,7 +9,7 @@ Requirements:
 
 Steps:
 
-1. inspect the SLE11 SP3 system
+1. inspect the SLE11 SP3 system<br>
     ```./bin/machinery inspect -x $host```
 
 2. upgrade the sle11 sp3 system
@@ -17,7 +17,7 @@ Steps:
     * select 'upgrade system'
     * follow the system upgrade dialogues
 
-3. reinspect the now upgraded SLE12 system
+3. reinspect the now upgraded SLE12 system<br>
     ```./bin/machinery inspect -x $host```
 
 
