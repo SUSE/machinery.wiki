@@ -9,16 +9,16 @@ Requirements:
 
 Steps:
 
-# inspect the SLE11 SP3 system
-```./bin/machinery inspect -x $host```
+1. inspect the SLE11 SP3 system
+    ```./bin/machinery inspect -x $host```
 
-# upgrade the sle11 sp3 system
-* boot from DVD (or other source) into the sle12 installer
-* select 'upgrade system'
-* follow the system upgrade dialogues
+2. upgrade the sle11 sp3 system
+    * boot from DVD (or other source) into the sle12 installer
+    * select 'upgrade system'
+    * follow the system upgrade dialogues
 
-# reinspect the now upgraded SLE12 system
-```./bin/machinery inspect -x $host```
+3. reinspect the now upgraded SLE12 system
+    ```./bin/machinery inspect -x $host```
 
 
 
