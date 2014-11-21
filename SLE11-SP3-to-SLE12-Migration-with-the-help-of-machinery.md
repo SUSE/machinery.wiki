@@ -11,7 +11,8 @@ A sample walk through an update of a SLE11 SP3 system with apache serving some s
 **Steps**:
 
 1. inspect the SLE11 SP3 system<br>
-    ```./bin/machinery inspect -x $host```
+    ```./bin/machinery inspect -x $host -n $host_sles11sp3``` 
+
 
 2. upgrade the sle11 sp3 system
     * boot from DVD (or other source) into the sle12 installer
@@ -19,7 +20,7 @@ A sample walk through an update of a SLE11 SP3 system with apache serving some s
     * follow the system upgrade dialogues
 
 3. reinspect the now upgraded SLE12 system<br>
-    ```./bin/machinery inspect -x $host```
+    ```./bin/machinery inspect -x $host -n $host_sles12```
 
 4. compare the two data from both inspections to see the changes that were made to the system by the upgrade
 
