@@ -23,6 +23,14 @@ A sample walk through an update of a SLE11 SP3 system with apache serving some s
     ```./bin/machinery inspect -x $host -n $host_sles12```
 
 4. compare the two data from both inspections to see the changes that were made to the system by the upgrade
+    * compare all scopes
+    ```./bin/machinery compare --show-all $host_sles11sp3 $host_sles12```
+    * compare the os versions
+    ```./bin/machinery compare --scope os $host_sles11sp3 $host_sles12```
+    * compare users and groups
+    ```./bin/machinery compare --scope users,groups $host_sles11sp3 $host_sles12```
+    * compare changed managed files
+    ```./bin/machinery compare --scope config-files $host_sles11sp3 $host_sles12```
 
 
 
