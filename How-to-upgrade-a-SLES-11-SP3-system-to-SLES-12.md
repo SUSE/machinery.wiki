@@ -19,15 +19,15 @@ The instructions will refer to the original system as `$host_original` and the m
 
 Start with inspecting the original system to create a full description which contains all the information needed to replicate the system as base for the migration:
 
-```machinery inspect -x $host_original```
+    machinery inspect -x $host_original
 
 Then create a new system on the target machine, which is supposed to run the migrated system. We will do this by exporting an AutoYaST profile from the description of our system to be migrated and use AutoYaST to get the new system installed. The first step is to clone the description, so we can use the original as a reference to validate the result later:
 
-```machinery copy $host_original $host_target```
+    machinery copy $host_original $host_target
 
 To create the AutoYaST description use:
 
-```machinery export-autoyast $host_target --autoyast-dir=/tmp/my_migration/```
+    machinery export-autoyast $host_target --autoyast-dir=/tmp/my_migration/
 
 Then install the new system using the exported AutoYaST description. Now you have a clone of the system you want to migrate.
 
@@ -45,13 +45,13 @@ Now you have an upgraded system running SLES 12 on a new machine, which should h
 
 To validate that the system was upgraded successfully we inspect the new system and compare it with the old system. Start with inspecting the new system:
 
-```./bin/machinery inspect -x $host_target```
+    machinery inspect -x $host_target
 
 This creates a new description, which can be used to compare it to the old one. Run the comparison and check the parts of the system which are most relevant to you to see the changes that were made to the system by the upgrade. Some examples:
 
 #### Compare the os versions
 
-```./bin/machinery compare --scope os $host_original $host_target```
+    machinery compare --scope os $host_original $host_target
 
 This will create the following output:
 
@@ -73,7 +73,7 @@ You can see that the version of the operating system was correctly upgraded.
 
 #### Compare users and groups
 
-```./bin/machinery compare --scope users,groups $host_original $host_target```
+    machinery compare --scope users,groups $host_original $host_target
 
 This will create an output like this:
 
@@ -111,7 +111,7 @@ You can see that there are some new users in SLES 12 and that all users of SLES 
 
 #### Compare the complete systems
 
-```./bin/machinery compare --show-all $host_original $host_target```
+    machinery compare --show-all $host_original $host_target
 
 This will list all differences between the system. It creates a list, which for example contains all the packages with their new versions, changed configuration files and files not managed by RPM.
 
