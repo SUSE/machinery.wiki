@@ -1,4 +1,4 @@
-# How to upgrade a SLE11 SP3 system to SLE12
+# How to upgrade a SLES 11 SP3 system to SLES 12
 
 Machinery can help you to do offline upgrades of systems from one operating system version to another. This is a sample walk through an update of a SUSE Linux Enterprise Server 11 Service Pack 3 system to SUSE Linux Enterprise Server 12. As an example it uses a system, which is running a web server serving static pages.
 
