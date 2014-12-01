@@ -23,13 +23,13 @@ Then create a new system on the target machine, which is supposed to run the mig
 
     machinery copy $host_original $host_target
 
-To create the AutoYaST description use:
+To create the AutoYaST profile use:
 
     machinery export-autoyast $host_target --autoyast-dir=/tmp/my_migration/
 
-This generated AutoYaST file can be adapted to additional requirements (E.G. adding an additional hard disk, network card or user) described in the [AutoYaST ducumentation](http://doc.opensuse.org/projects/autoyast/).
+This generated AutoYaST profile can be adapted to additional requirements (e.g. adding an additional hard disk, network card, or user). This is described in the [AutoYaST ducumentation](http://doc.opensuse.org/projects/autoyast/).
 
-Then install the new system using the exported AutoYaST description. There are different ways to install a new system which is described in the [invoking section of AutoYaST documentation](http://doc.opensuse.org/projects/autoyast/Invoking.html#invoking_autoinst).
+Then install the new system using the exported AutoYaST profile. There are different ways to install a new system via AutoYaST. They are described in the section about [Invoking the Auto-Installatiin Process](http://doc.opensuse.org/projects/autoyast/Invoking.html#invoking_autoinst) in the AutoYaST documentation.
 
 Now you have a clone of the system you want to migrate.
 
