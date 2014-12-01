@@ -29,7 +29,7 @@ To create the AutoYaST description use:
 
 This generated AutoYaST file can be adapted to additional requirements (E.G. adding an additional hard disk, network card or user) described in the [AutoYaST ducumentation](http://doc.opensuse.org/projects/autoyast/).
 
-Then install the new system using the exported AutoYaST description. There are different ways to install a new system which is described in the [invoking section of AutoYaST docu.](http://doc.opensuse.org/projects/autoyast/Invoking.html#invoking_autoinst).
+Then install the new system using the exported AutoYaST description. There are different ways to install a new system which is described in the [invoking section of AutoYaST docu](http://doc.opensuse.org/projects/autoyast/Invoking.html#invoking_autoinst).
 
 Now you have a clone of the system you want to migrate.
 
