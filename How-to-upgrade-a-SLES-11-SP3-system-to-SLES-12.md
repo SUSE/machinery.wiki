@@ -29,7 +29,7 @@ To create the AutoYaST profile use:
 
 This generated AutoYaST profile can be adapted to additional requirements (e.g. adding an additional hard disk, network card, or user). This is described in the [AutoYaST ducumentation](http://doc.opensuse.org/projects/autoyast/).
 
-Then install the new system using the exported AutoYaST profile. There are different ways to install a new system via AutoYaST. They are described in the section about [Invoking the Auto-Installatiin Process](http://doc.opensuse.org/projects/autoyast/Invoking.html#invoking_autoinst) in the AutoYaST documentation.
+Then install the new system using the exported AutoYaST profile. There are different ways to install a new system via AutoYaST. They are described in the section about [Invoking the Auto-Installation Process](http://doc.opensuse.org/projects/autoyast/Invoking.html#invoking_autoinst) in the AutoYaST documentation or/and in the [parameter description of Linuxrc](https://en.opensuse.org/SDB:Linuxrc#AutoYaST_Profile_Handling).
 
 Now you have a clone of the system you want to migrate.
 
