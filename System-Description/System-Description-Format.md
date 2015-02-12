@@ -733,3 +733,8 @@ version of Machinery.
 
 * Add the missing GID key for NIS placeholder entries in groups.
 
+### Version 3
+
+* Schema version 3 stores the analyzed data under the directory "analyze" and config files diffs in the config_file_diffs subdirectory. So the existing directory config-file-diffs needs to be moved.
+
+* It also adds a "package_manager" attribute to the repository.
