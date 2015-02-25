@@ -591,7 +591,7 @@ JSON Example:
       "autorefresh": false,
       "gpgcheck": true,
       "priority": 99,
-      "package_manager": "zypper"
+      "package_manager": "zypp"
     }
   ]
 ```
