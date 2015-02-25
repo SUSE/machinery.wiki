@@ -590,12 +590,13 @@ JSON Example:
       "enabled": true,
       "autorefresh": false,
       "gpgcheck": true,
-      "priority": 99
+      "priority": 99,
+      "package_manager": "zypper"
     }
   ]
 ```
 
-Here all information for repositories configured in the inspected system get stored. The repo alias, it repo name, its url, type, if it is enabled and if autorefresh is on, if the gpg key is checked for it and the repository priority.
+Here all information for repositories configured in the inspected system get stored. The repo alias, it repo name, its url, type, if it is enabled and if autorefresh is on, if the gpg key is checked for it, the repository priority and the package manager (zypp or yum).
 
 | item        | description | type                |
 |-------------|-------------|---------------------|
