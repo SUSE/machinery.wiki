@@ -216,7 +216,7 @@ If the file got modified, the kind of modification gets stored:
 
 | item            | description                          | type                       |
 |-----------------|--------------------------------------|----------------------------|
-| changes         | what is changed                      | array (at least one of: mode, md5, group, user,replaced)                     |
+| changes         | what is changed                      | array (at least one of: size, mode, md5, device_number, link_path, user, group, time, capabilities, replaced, other_rpm_change)                     |
 | mode            | the permissions of the file          | string pattern (octal permission bits) |
 | user            | the file owner                       | string                     |
 | group           | the group owning the file            | string                     |
@@ -324,7 +324,7 @@ If the file got modified, the kind of modification gets stored:
 
 | item    | description | type           |
 |---------|-------------|----------------|
-| changes | what is changed | array (at least one of: mode, md5, group, user,replaced)         |
+| changes | what is changed | array (at least one of: size, mode, md5, device_number, link_path, user, group, time, capabilities, replaced, other_rpm_change))         |
 | mode    | file permissions | string pattern (octal permission bits) |
 | user    | file owner | string         |
 | group   | file group | string         |
