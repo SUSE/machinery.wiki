@@ -4,19 +4,23 @@ As Machinery gets a lot new features that might not yet be stable enough for eve
 
 ## Enabling experimental features
 
-In order to use experimental features you have to edit the machinery configuration and turn them on. To do so you need to edit the config file located at
+In order to use experimental features you have to edit the machinery configuration and turn them on. To do so you need to run
 
 ```
-~/.machinery/machinery.config
+machinery config experimental_features on
 ```
 
-and add the line
+Once done the experimental features listed below will be available to you. To see if you have experimental features on or off, just run
 
 ```
-experimental_features: true
+machinery config experimental_features
 ```
 
-to it. Once done the experimental features listed below will be available to you.
+and to turn them off again run
+
+```
+machinery config experimental_features off
+```
 
 ## Current experimental features
 
