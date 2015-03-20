@@ -8,7 +8,7 @@
 
 ## Howtos
 
-* [[How to upgrade a SLES 11 SP3 system to SLES12]]
+* [[How to upgrade a SLES 11 SP3 system to SLES 12]]
 
 ## Contributing to Machinery
 
