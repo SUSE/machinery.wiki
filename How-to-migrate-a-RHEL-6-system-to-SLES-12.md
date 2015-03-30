@@ -36,7 +36,9 @@ These items need to migrated to the new SLES12 system.
 
 ### 3. Re-build same functionality on a SLES12 system
 
-* setup sles12
+* setup standard SLES12 system
+  ( https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf )
+
 * enable httpd
 * copy unmanaged files from /var/www/html to /srv/www
 
