@@ -18,7 +18,7 @@ The instructions will refer to the original system as `$host_rhel` and the migra
 
 Start with inspecting the original system to create a full description which contains all the information needed to create a report:
 
-    machinery inspect --extract-files $host_rhel
+    $ machinery inspect --extract-files $host_rhel
 
 ### 2. Get an overview about the RHEL6 system
 
@@ -26,7 +26,7 @@ In this step you want to understand the system's configuration, this requires ad
 
 Show the report which describes the RHEL6 system:
 
-    machinery show --html $host_rhel
+    $ machinery show --html $host_rhel
 
 You need to interpret the report and find the essential information, this requires advanced administrator's knowledge. Based on this page you can find out details about configuration, e.g. running services, on $host_rhel.
 
@@ -52,12 +52,12 @@ These items need to migrated to the new SLES12 system.
 
 * Copy the static html pages from `$host_rhel` `/var/www/html` to `$host_sles` `/srv/www/htdocs`:
 
-    scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/
+  `$ scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/`
 
 ### 4. Validate the result of the migration
 
 To validate that the system was upgraded successfully we inspect the new system and compare it with the old system. Start with inspecting the new system:
 
-    machinery inspect --extract-files $host_sles
+    $ machinery inspect --extract-files $host_sles
 
 
