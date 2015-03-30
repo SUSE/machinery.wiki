@@ -24,11 +24,9 @@ Start with inspecting the original system to create a full description which con
 
 In this step we want to understand the system's configuration, this requires advanced administrator's knowledge. The system description shown in HTML output makes this easier.
 
-Show the system description of the RHEL6 system:
+Open the system description of the RHEL6 system in the web browser:
 
     $ machinery show --html $host_rhel
-
-You need to interpret the system description and find the essential information. Based on this page you can find out details about configuration, e.g. running services, on $host_rhel.
 
 In this example the critical information is stored in
 
@@ -39,7 +37,7 @@ These items need to migrated to the new SLES12 system.
 
 ### 3. Re-build same functionality on a SLES12 system
 
-Using the insight we got from the report we will setup a SLES12 system which offers the same service and delivers the same web pages.
+Using the insight we got from the system description we will setup a SLES12 system which offers the same service and delivers the same web pages.
 
 * Setup Standard SLES12 System
 
