@@ -1,6 +1,6 @@
-Machinery can help you to do offline upgrades of systems from one operating system version to another. This is a sample walk through an update of a Red Hat Enterprise Linux 6 system to SUSE Linux Enterprise Server 12. As an example it uses a system, which is running a web server serving static pages.
+Machinery can help you to migrate from one operating system to another. This is a sample walk through a migration of a Red Hat Enterprise Linux 6 system to SUSE Linux Enterprise Server 12. As an example it uses a system, which is running a web server serving static pages.
 
-Machinery is used to get an overview about the initial system and to validate the result of the migration. This way you can create an upgraded system without affecting the original system, so you can test that the result works and does what is expected before taking down the original system or doing changes to it, which are hard to revert in case of problems.
+Machinery is used to get an overview about the initial system. This way you can migrate the system without affecting the original system, so you can test that the result works and does what is expected before taking down the original system or doing changes to it, which are hard to revert in case of problems.
 
 ## Requirements
 
@@ -8,7 +8,6 @@ Machinery is used to get an overview about the initial system and to validate th
 * Separate machine, where the new system is set up and tested
 * SLES 12 medium, e.g. a DVD
 * Different system running Machinery
-* Advanced administrator's knowledge
 
 ## Steps
 
@@ -16,34 +15,39 @@ The instructions will refer to the original system as `$host_rhel` and the migra
 
 ### 1. Inspect RHEL6 system
 
-Start with inspecting the original system to create a full description which contains all the information needed to create a report:
+Start with inspecting the original system to create a full description which contains all the information needed to understand the system's configuration:
 
     $ machinery inspect --extract-files $host_rhel
 
-### 2. Get an overview about the RHEL6 system
+### 2. Get an Overview about the RHEL6 System
 
-In this step we want to understand the system's configuration, this requires advanced administrator's knowledge. The system description shown in HTML output makes this easier.
+In this step we want to understand the system's configuration, this requires advanced administrator's knowledge. The system description shown as HTML output makes this easier.
 
 Open the system description of the RHEL6 system in the web browser:
 
     $ machinery show --html $host_rhel
 
-In this example the critical information is stored in
+The system description has many different sections which represent different scopes. 
+In this example the critical information is stored in:
 
-* Unmanaged files: /var/www/html/*
-* Sevices: httpd
+* Unmanaged files
+  /var/www/html/*
+
+* Sevices
+  httpd
+
 
 These items need to migrated to the new SLES12 system.
 
-### 3. Re-build same functionality on a SLES12 system
+### 3. Re-Build Same Functionality on a SLES12 System
 
-Using the insight we got from the system description we will setup a SLES12 system which offers the same service and delivers the same web pages.
+Using the insight we got from the system description, we will setup a SLES12 system which offers the same service and delivers the same web pages.
 
-* Setup Standard SLES12 System
+* Setup standard SLES12 system
 
   See: https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf 
 
-* Install and Enable Web Server:
+* Install and enable web server:
 
    `# zypper in httpd`
 
@@ -51,13 +55,13 @@ Using the insight we got from the system description we will setup a SLES12 syst
 
    `# systemctl enable apache2.service`
 
-* Copy the Static HTML Pages 
+* Copy the static HTML pages 
  
    On RHEL static html pages are stored in a different directory than on SLES.
    These files need to be copied from `/var/www/html` on RHEL to `/srv/www/htdocs` on SLES:
 
    `$ scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/`
 
-### 4. Validate the result of the migration
+### 4. Validate the Result of the Migration
 
 To validate that the system was upgraded successfully we check that the original web pages are available on `$host_sles` by accessing the host with a web browser.
