@@ -12,3 +12,9 @@ Machinery is used to get an overview about the initial system and to validate th
 ## Steps
 
 The instructions will refer to the original system as `$host_rhel` and the migrated system as `$host_sles`. Replace them by the real names of the hosts you use.
+
+### 1. Inspect RHEL6 system
+
+Start with inspecting the original system to create a full description which contains all the information needed to create a report:
+
+    machinery inspect --extract-files $host_rhel
