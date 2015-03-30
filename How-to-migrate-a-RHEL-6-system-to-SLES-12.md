@@ -31,9 +31,11 @@ The system description has many different sections which represent different sco
 In this example the critical information is stored in:
 
 * Unmanaged files
+
   /var/www/html/*
 
 * Sevices
+
   httpd
 
 
