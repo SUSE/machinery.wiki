@@ -26,3 +26,25 @@ Show the report which describes the services running on the RHEL6 system.
     machinery show --html $host_rhel
 
 Based on this page you can find out details about configuration, e.g. running services, on $host_rhel.
+
+In this example the critical information is following:
+
+* Unmanaged files: /var/www/html
+* Sevices: httpd
+
+These items need to migrated to the new SLES12 system.
+
+### 3. Re-build same functionality on a SLES12 system
+
+* setup sles12
+* enable httpd
+* copy unmanaged files from /var/www/html to /srv/www
+
+
+### 4. Validate the result of the migration
+
+To validate that the system was upgraded successfully we inspect the new system and compare it with the old system. Start with inspecting the new system:
+
+    machinery inspect --extract-files $host_sles
+
+
