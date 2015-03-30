@@ -56,8 +56,4 @@ These items need to migrated to the new SLES12 system.
 
 ### 4. Validate the result of the migration
 
-To validate that the system was upgraded successfully we inspect the new system and compare it with the old system. Start with inspecting the new system:
-
-    $ machinery inspect --extract-files $host_sles
-
-
+To validate that the system was upgraded successfully we check that the original web pages are available on `$host_sles` by accessing the host with a web browser.
