@@ -10,3 +10,5 @@ Machinery is used to get an overview about the initial system and to validate th
 * Different system running Machinery
 
 ## Steps
+
+The instructions will refer to the original system as `$host_rhel` and the migrated system as `$host_sles`. Replace them by the real names of the hosts you use.
