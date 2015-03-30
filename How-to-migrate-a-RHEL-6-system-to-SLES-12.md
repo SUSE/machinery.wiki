@@ -22,15 +22,15 @@ Start with inspecting the original system to create a full description which con
 
 ### 2. Get an overview about the RHEL6 system
 
-In this step you want to understand the system's configuration, this requires advanced administrator's knowledge. An html report by machinery makes this easier.
+In this step we want to understand the system's configuration, this requires advanced administrator's knowledge. The system description shown in HTML output makes this easier.
 
-Show the report which describes the RHEL6 system:
+Show the system description of the RHEL6 system:
 
     $ machinery show --html $host_rhel
 
-You need to interpret the report and find the essential information, this requires advanced administrator's knowledge. Based on this page you can find out details about configuration, e.g. running services, on $host_rhel.
+You need to interpret the system description and find the essential information. Based on this page you can find out details about configuration, e.g. running services, on $host_rhel.
 
-In this example the critical information is following:
+In this example the critical information is stored in
 
 * Unmanaged files: /var/www/html/*
 * Sevices: httpd
