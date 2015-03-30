@@ -55,7 +55,7 @@ Using the insight we got from the report we will setup a SLES12 system which off
 
 * Copy the Static HTML Pages 
  
-   On RHEL static html pages are stored at a different location than on SLES.
+   On RHEL static html pages are stored in a different directory than on SLES.
    These files need to be copied from `/var/www/html` on RHEL to `/srv/www/htdocs` on SLES:
 
    `$ scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/`
