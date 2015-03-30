@@ -39,10 +39,11 @@ These items need to migrated to the new SLES12 system.
 
 ### 3. Re-build same functionality on a SLES12 system
 
-* setup standard SLES12 system
-  ( https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf )
+* Setup Standard SLES12 System
 
-* Install and enable web server:
+  See: https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf 
+
+* Install and Enable Web Server:
 
    `# zypper in httpd`
 
@@ -50,9 +51,12 @@ These items need to migrated to the new SLES12 system.
 
    `# systemctl enable apache2.service`
 
-* Copy the static html pages from `$host_rhel` `/var/www/html` to `$host_sles` `/srv/www/htdocs`:
+* Copy the Static HTML Pages 
+ 
+   The location of static html pages is on RHEL a different than on SLES.
+   These files need to be copied from `/var/www/html` on RHEL to `/srv/www/htdocs` on SLES:
 
-  `$ scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/`
+   `$ scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/`
 
 ### 4. Validate the result of the migration
 
