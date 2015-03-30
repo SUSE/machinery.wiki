@@ -43,9 +43,9 @@ These items need to migrated to the new SLES12 system.
   ( https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf )
 
 * install and enable httpd 
-   # zypper in httpd
-   # systemctl start apache2.service
-   # systemctl enable apache2.service
+   `# zypper in httpd`
+   `# systemctl start apache2.service`
+   `# systemctl enable apache2.service`
 
 * copy unmanaged files from /var/www/html to /srv/www/htdocs
 scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/
