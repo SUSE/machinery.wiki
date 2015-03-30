@@ -18,3 +18,11 @@ The instructions will refer to the original system as `$host_rhel` and the migra
 Start with inspecting the original system to create a full description which contains all the information needed to create a report:
 
     machinery inspect --extract-files $host_rhel
+
+### 2. Show the report 
+
+Show the report which describes the services running on the RHEL6 system.
+
+    machinery show --html $host_rhel
+
+Based on this page you can find out details about configuration, e.g. running services, on $host_rhel.
