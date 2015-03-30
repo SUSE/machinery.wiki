@@ -43,9 +43,9 @@ These items need to migrated to the new SLES12 system.
 
 Using the insight we got from the system description, we will setup a SLES12 system which offers the same service and delivers the same web pages.
 
-* Setup standard SLES12 system
-
-  See: https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf 
+* Setup a standard SLES12 system
+  
+  If you are in doubt follow the [SLES12 Installion Quick Start](https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf) (PDF).
 
 * Install and enable web server:
 
