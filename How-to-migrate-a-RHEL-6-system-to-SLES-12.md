@@ -8,6 +8,7 @@ Machinery is used to get an overview about the initial system and to validate th
 * Separate machine, where the new system is set up and tested
 * SLES 12 medium, e.g. a DVD
 * Different system running Machinery
+* Advanced Administrator's Knowledge
 
 ## Steps
 
@@ -19,17 +20,19 @@ Start with inspecting the original system to create a full description which con
 
     machinery inspect --extract-files $host_rhel
 
-### 2. Show the report 
+### 2. Get an overview about the RHEL6 system
 
-Show the report which describes the services running on the RHEL6 system.
+In this step you want to understand the system's configuration, this requires advanced administrator's knowledge. An html report by machinery makes this easier.
+
+Show the report which describes the RHEL6 system:
 
     machinery show --html $host_rhel
 
-Based on this page you can find out details about configuration, e.g. running services, on $host_rhel.
+You need to interpret the report and find the essential information, this requires advanced administrator's knowledge. Based on this page you can find out details about configuration, e.g. running services, on $host_rhel.
 
 In this example the critical information is following:
 
-* Unmanaged files: /var/www/html
+* Unmanaged files: /var/www/html/*
 * Sevices: httpd
 
 These items need to migrated to the new SLES12 system.
@@ -39,9 +42,13 @@ These items need to migrated to the new SLES12 system.
 * setup standard SLES12 system
   ( https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf )
 
-* enable httpd
-* copy unmanaged files from /var/www/html to /srv/www
+* install and enable httpd 
+   # zypper in httpd
+   # systemctl start apache2.service
+   # systemctl enable apache2.service
 
+* copy unmanaged files from /var/www/html to /srv/www/htdocs
+scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/
 
 ### 4. Validate the result of the migration
 
