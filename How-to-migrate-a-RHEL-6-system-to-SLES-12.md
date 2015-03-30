@@ -8,7 +8,7 @@ Machinery is used to get an overview about the initial system and to validate th
 * Separate machine, where the new system is set up and tested
 * SLES 12 medium, e.g. a DVD
 * Different system running Machinery
-* Advanced Administrator's Knowledge
+* Advanced administrator's knowledge
 
 ## Steps
 
