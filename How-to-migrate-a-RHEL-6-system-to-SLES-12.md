@@ -50,8 +50,9 @@ These items need to migrated to the new SLES12 system.
 
    `# systemctl enable apache2.service`
 
-* copy unmanaged files from /var/www/html to /srv/www/htdocs
-scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/
+* Copy the static html pages from `$host_rhel` `/var/www/html` to `$host_sles` `/srv/www/htdocs`:
+
+    scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/
 
 ### 4. Validate the result of the migration
 
