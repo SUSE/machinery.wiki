@@ -66,4 +66,4 @@ Using the insight we got from the system description, we will setup a SLES12 sys
 
 ### 4. Validate the Result of the Migration
 
-To validate that the system was upgraded successfully we check that the original web pages are available on `$host_sles` by accessing the host with a web browser.
+To validate that the system was migrated successfully we check that the original web pages are available on `$host_sles` by accessing the host using a web browser.
