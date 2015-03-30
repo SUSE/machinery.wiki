@@ -39,6 +39,8 @@ These items need to migrated to the new SLES12 system.
 
 ### 3. Re-build same functionality on a SLES12 system
 
+Using the insight we got from the report we will setup a SLES12 system which offers the same service and delivers the same web pages.
+
 * Setup Standard SLES12 System
 
   See: https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf 
