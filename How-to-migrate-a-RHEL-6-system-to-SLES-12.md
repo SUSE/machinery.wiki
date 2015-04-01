@@ -71,4 +71,19 @@ Using the insight we got from the system description, we will set up a SLES12 sy
 
 ### 4. Validate the Result of the Migration
 
-To validate that the system was migrated successfully we check that the original web pages are available on `$host_sles` by accessing the host using a web browser.
+There are two ways to validate that the migration was successful. The more similar both systems are the easier it is to compare the system descriptions. If the systems are very different, checking the system as a black box on the functinal level makes more sense.
+
+* Functional Level
+
+  To validate that the system was migrated successfully we check that the original web pages are available on $host_sles` by accessing the host using a web browser.
+
+* System Description Level
+
+  We inspect the new system and create a system description:
+
+  $ machinery inspect $host_suse
+
+  This system description of the SLES system is compared to the system description of the original RHEL system:
+
+  $ machinery compare $host_rhel $host_suse
+
