@@ -25,7 +25,7 @@ If you are aware of directories not containing relevant data, you can filter the
 
 ### 2. Get an Overview about the RHEL6 System
 
-In this step we want to understand the system's configuration, this requires advanced administrator's knowledge. The system description shown as HTML output makes this easier.
+In this step we want to understand the system's configuration, this requires advanced administrator knowledge. The system description shown as HTML output makes this easier.
 
 Open the system description of the RHEL6 system in the web browser:
 
