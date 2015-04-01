@@ -75,7 +75,7 @@ There are two ways to validate that the migration was successful. The more simil
 
 * Functional Level
 
-  To validate that the system was migrated successfully we check that the original web pages are available on $host_sles` by accessing the host using a web browser.
+  To validate that the system was migrated successfully we check that the original web pages are available on `$host_sles` by accessing the host using a web browser.
 
 * System Description Level
 
