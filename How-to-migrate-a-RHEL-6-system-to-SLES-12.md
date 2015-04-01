@@ -37,6 +37,8 @@ To figure out which services are provided by the RHEL6 system you can have a loo
 
 In this example an `httpd` was running so it does make sense to check the Unmanaged files section for related information to see if the service was actually in use. In this particular case `/var/www/html/` contained several files.
 
+You should also have a look at the `config-files` section to check if configuration files were changed. If there are no changes reported - as in this example - we can assume that `httpd` is running with defaults.
+
 These findings need to be migrated to the new SLES12 system.
 
 ### 3. Re-Build Same Functionality on a SLES12 System
