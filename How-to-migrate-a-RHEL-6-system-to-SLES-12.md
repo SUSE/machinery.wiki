@@ -19,7 +19,7 @@ Start with inspecting the original system to create a full description which con
 
     $ machinery inspect --extract-files $host_rhel
 
-If there are directories not to contain relevant data you can filter them out. This enhances the inspection of the system and increaseas the clarity of the system description:
+If you are aware of directories not containing relevant data, you can filter them out. This speeds up the inspection of the system and increases the clarity of the system description:
 
     $ machinery inspect --extract-files $host_rhel --skip-files '/var/log,/var/spool,/var/lock'
 
@@ -31,7 +31,8 @@ Open the system description of the RHEL6 system in the web browser:
 
     $ machinery show --html $host_rhel
 
-The system description has many different sections which represent different scopes. 
+The system description has various sections which represent different scopes. The better you filtered in step 1 the easier it is to find the content you want to migrate.
+
 In this example the critical information is stored in:
 
 * Unmanaged files
