@@ -17,8 +17,11 @@ The instructions will refer to the original system as `$host_rhel` and the migra
 
 Start with inspecting the original system to create a full description which contains all the information needed to understand the system's configuration:
 
-    $ machinery inspect --extract-files $host_rhel --skip-files '/var/log,/var/spool,/var/lock,/var/lib,/var/lib/alternatives,/var/cache/,/etc/rc.d/,/etc/alternatives'
+    $ machinery inspect --extract-files $host_rhel
 
+If there are directories not to contain relevant data you can filter them out. This enhances the inspection of the system and increaseas the clarity of the system description:
+
+    $ machinery inspect --extract-files $host_rhel --skip-files '/var/log,/var/spool,/var/lock'
 
 ### 2. Get an Overview about the RHEL6 System
 
