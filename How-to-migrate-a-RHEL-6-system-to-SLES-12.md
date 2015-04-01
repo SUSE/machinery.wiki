@@ -33,18 +33,11 @@ Open the system description of the RHEL6 system in the web browser:
 
 The system description has various sections which represent different scopes. The better you filtered in step 1 the easier it is to find the content you want to migrate.
 
-In this example the critical information is stored in:
+To figure out which services are provided by the RHEL6 system you can have a look at the services section of the system description.
 
-* Unmanaged files
+In this example an `httpd` was running so it does make sense to check the Unmanaged files section for related information to see if the service was actually in use. In this particular case `/var/www/html/` contained several files.
 
-  /var/www/html/*
-
-* Sevices
-
-  httpd
-
-
-These items need to migrated to the new SLES12 system.
+These findings need to be migrated to the new SLES12 system.
 
 ### 3. Re-Build Same Functionality on a SLES12 System
 
