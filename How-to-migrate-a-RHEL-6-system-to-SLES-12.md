@@ -71,7 +71,7 @@ Using the insight we got from the system description, we will set up a SLES12 sy
 
 ### 4. Validate the Result of the Migration
 
-There are two ways to validate that the migration was successful. The more similar both systems are the easier it is to compare the system descriptions. If the systems are very different, checking the system as a black box on the functinal level makes more sense.
+There are two ways to validate that the migration was successful. The more similar both systems are the easier it is to compare the system descriptions. If the systems are very different, checking the system as a black box on the functional level makes more sense.
 
 * Validation on the functional level
 
@@ -87,4 +87,4 @@ There are two ways to validate that the migration was successful. The more simil
 
       $ machinery compare $host_suse $host_rhel
 
-  It takes advanced system administrator knowledge to decide if shown differences are inteneded and acceptable.
+  It takes advanced system administrator knowledge to decide if shown differences are intended and acceptable.
