@@ -73,11 +73,11 @@ Using the insight we got from the system description, we will set up a SLES12 sy
 
 There are two ways to validate that the migration was successful. The more similar both systems are the easier it is to compare the system descriptions. If the systems are very different, checking the system as a black box on the functinal level makes more sense.
 
-* Functional Level
+* Validation on the functional level
 
   To validate that the system was migrated successfully we check that the original web pages are available on `$host_sles` by accessing the host using a web browser.
 
-* System Description Level
+* Validation on the system description Level
 
   We inspect the new system and create a system description:
 
