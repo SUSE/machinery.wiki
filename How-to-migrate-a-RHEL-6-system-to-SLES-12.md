@@ -17,7 +17,7 @@ The instructions will refer to the original system as `$host_rhel` and the migra
 
 Start with inspecting the original system to create a full description which contains all the information needed to understand the system's configuration:
 
-    $ machinery inspect --extract-files $host_rhel
+    $ machinery inspect --extract-files $host_rhel 
 
 If you are aware of directories not containing relevant data, you can filter them out. This speeds up the inspection of the system and increases the clarity of the system description:
 
