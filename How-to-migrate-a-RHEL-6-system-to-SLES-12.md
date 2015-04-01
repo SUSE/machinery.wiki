@@ -81,10 +81,10 @@ There are two ways to validate that the migration was successful. The more simil
 
   We inspect the new system and create a system description:
 
-      $ machinery inspect $host_suse
+      $ machinery inspect $host_sles
 
   This system description of the SLES system is compared to the system description of the original RHEL system:
 
-      $ machinery compare $host_suse $host_rhel
+      $ machinery compare $host_sles $host_rhel
 
   It takes advanced system administrator knowledge to decide if shown differences are intended and acceptable.
