@@ -85,5 +85,6 @@ There are two ways to validate that the migration was successful. The more simil
 
   This system description of the SLES system is compared to the system description of the original RHEL system:
 
-      $ machinery compare $host_rhel $host_suse
+      $ machinery compare $host_suse $host_rhel
 
+  It takes advanced system administrator knowledge to decide if shown differences are all right.
