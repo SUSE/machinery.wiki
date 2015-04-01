@@ -52,7 +52,7 @@ Using the insight we got from the system description, we will set up a SLES12 sy
 
 * Set up a standard SLES12 system
   
-  If you are in doubt follow the [SLES12 Installion Quick Start](https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf) (PDF).
+  If you are in doubt follow the [SLES12 Installation Quick Start](https://www.suse.com/documentation/sles-12/pdfdoc/book_quickstarts/book_quickstarts.pdf) (PDF).
 
 * Install and enable web server:
 
