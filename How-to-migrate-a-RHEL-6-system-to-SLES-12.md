@@ -99,8 +99,8 @@ Using the insight we got from the system description, we will set up a SLES12 sy
  
    On RHEL static html pages are stored in a different directory than on SLES.
    These files need to be copied from `/var/www/html` on RHEL to `/srv/www/htdocs` on SLES:
-
-   `$ scp -r $host_rhel:/var/www/html/* $host_sles:/src/www/htdocs/`
+   
+   `$host_sles: # scp -r $host_rhel:/var/www/html/* /srv/www/htdocs/`
 
 ### 4. Validate the Result of the Migration
 
@@ -121,3 +121,34 @@ There are two ways to validate that the migration was successful. The more simil
       $ machinery compare $host_sles $host_rhel
 
   It takes advanced system administrator knowledge to decide if shown differences are intended and acceptable.
+
+```
+# Services
+
+Only in 'wiki_sles':
+[...]
+  * httpd.service: enabled
+[...]
+  * httpd: on
+[...]
+
+# Unmanaged files
+
+Only in 'wiki_sles':
+[...]
+  * /srv/www/htdocs/index.html (file)
+  * /srv/www/htdocs/page1.html (file)
+  * /srv/www/htdocs/subdir/ (dir)
+[...]
+Only in 'wiki_rhel':
+[...]
+  * /var/www/html/index.html (file)
+  * /var/www/html/page1.html (file)
+  * /var/www/html/subdir/ (dir)
+[...]
+
+
+[...]
+  * httpd.service: enabled
+[...]
+```
