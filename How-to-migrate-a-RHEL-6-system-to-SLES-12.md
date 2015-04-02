@@ -125,7 +125,7 @@ There are two ways to validate that the migration was successful. The more simil
 ```
 # Services
 
-Only in 'wiki_sles':
+Only in '$host_sles':
 [...]
   * httpd.service: enabled
 [...]
@@ -134,13 +134,13 @@ Only in 'wiki_sles':
 
 # Unmanaged files
 
-Only in 'wiki_sles':
+Only in '$host_sles':
 [...]
   * /srv/www/htdocs/index.html (file)
   * /srv/www/htdocs/page1.html (file)
   * /srv/www/htdocs/subdir/ (dir)
 [...]
-Only in 'wiki_rhel':
+Only in '$host_rhel':
 [...]
   * /var/www/html/index.html (file)
   * /var/www/html/page1.html (file)
