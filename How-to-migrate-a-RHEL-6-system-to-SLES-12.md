@@ -55,6 +55,7 @@ In this example an `httpd` was running so it does make sense to check the Unmana
 
 ```
 # Unmanaged files [$host_rhel] (2015-04-02 11:22:48)
+
   Files extracted: no
   * /bin/iptables-xml (link)
   * /etc/aliases.db (file)
@@ -66,6 +67,15 @@ In this example an `httpd` was running so it does make sense to check the Unmana
 ```
 
 You should also have a look at the `config-files` section to check if configuration files were changed. If there are no changes reported - as in this example - we can assume that `httpd` is running with defaults.
+
+```
+# Changed configuration files [$host_rhel] (2015-03-30 14:18:01)
+
+  Files extracted: no
+  * /etc/maven/maven2-depmap.xml (jpackage-utils-1.7.5, size, md5)
+  * /usr/lib64/security/classpath.security (libgcj-4.4.7, md5)
+```
+
 
 These findings need to be migrated to the new SLES12 system.
 
