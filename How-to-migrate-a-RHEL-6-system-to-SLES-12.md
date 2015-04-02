@@ -31,6 +31,26 @@ Open the system description of the RHEL6 system in the web browser:
 
     $ machinery show --html $host_rhel
 
+```
+# Unmanaged files [rhel6] (2015-04-02 11:22:48)
+  Files extracted: no
+  * /.autofsck (file)
+  * /bin/iptables-xml (link)
+  * /etc/.pwd.lock (file)
+  * /etc/aliases.db (file)
+[...]
+  * /var/log/yum.log (file)
+  * /var/spool/abrt/abrt-db (file)
+  * /var/spool/mail/rpc (file)
+  * /var/spool/plymouth/boot.log (file)
+  * /var/spool/postfix/pid/master.pid (file)
+  * /var/www/html/index.html (file)
+  * /var/www/html/page1.html (file)
+  * /var/www/html/subdir/ (dir)
+```
+
+
+
 The system description has various sections which represent different scopes. The better you filtered in step 1 the easier it is to find the content you want to migrate.
 
 To figure out which services are provided by the RHEL6 system you can have a look at the services section of the system description.
