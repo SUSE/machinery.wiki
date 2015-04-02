@@ -146,9 +146,4 @@ Only in 'wiki_rhel':
   * /var/www/html/page1.html (file)
   * /var/www/html/subdir/ (dir)
 [...]
-
-
-[...]
-  * httpd.service: enabled
-[...]
 ```
