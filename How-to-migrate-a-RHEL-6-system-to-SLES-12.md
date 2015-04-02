@@ -122,7 +122,7 @@ There are two ways to validate that the migration was successful. The more simil
 
   It takes advanced system administrator knowledge to decide if shown differences are intended and acceptable.
 
-```
+  ```
 # Services
 
 Only in '$host_sles':
@@ -146,4 +146,4 @@ Only in '$host_rhel':
   * /var/www/html/page1.html (file)
   * /var/www/html/subdir/ (dir)
 [...]
-```
+   ```
