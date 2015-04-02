@@ -31,23 +31,7 @@ Open the system description of the RHEL6 system in the web browser:
 
     $ machinery show --html $host_rhel
 
-```
-# Unmanaged files [rhel6] (2015-04-02 11:22:48)
-  Files extracted: no
-  * /.autofsck (file)
-  * /bin/iptables-xml (link)
-  * /etc/.pwd.lock (file)
-  * /etc/aliases.db (file)
-[...]
-  * /var/log/yum.log (file)
-  * /var/spool/abrt/abrt-db (file)
-  * /var/spool/mail/rpc (file)
-  * /var/spool/plymouth/boot.log (file)
-  * /var/spool/postfix/pid/master.pid (file)
-  * /var/www/html/index.html (file)
-  * /var/www/html/page1.html (file)
-  * /var/www/html/subdir/ (dir)
-```
+
 
 
 
@@ -55,7 +39,31 @@ The system description has various sections which represent different scopes. Th
 
 To figure out which services are provided by the RHEL6 system you can have a look at the services section of the system description.
 
+```
+# Services [$host_rhel] (2015-03-30 14:18:01)
+  * abrt-ccpp: on
+[...]
+  * crond: on
+  * cups: on
+  * haldaemon: on
+  * htcacheclean: off
+  * httpd: on
+[...]
+```
+
 In this example an `httpd` was running so it does make sense to check the Unmanaged files section for related information to see if the service was actually in use. In this particular case `/var/www/html/` contained several files.
+
+```
+# Unmanaged files [$host_rhel] (2015-04-02 11:22:48)
+  Files extracted: no
+  * /bin/iptables-xml (link)
+  * /etc/aliases.db (file)
+[...]
+  * /var/log/yum.log (file)
+  * /var/www/html/index.html (file)
+  * /var/www/html/page1.html (file)
+  * /var/www/html/subdir/ (dir)
+```
 
 You should also have a look at the `config-files` section to check if configuration files were changed. If there are no changes reported - as in this example - we can assume that `httpd` is running with defaults.
 
