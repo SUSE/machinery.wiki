@@ -30,4 +30,4 @@ machinery config experimental_features off
 
 * HTML output for `compare` command
 
-   The `--html` option passed to `machinery compare` shows the comparison in the web browser.
+   The `--html` option passed to `machinery compare` shows the result of comparison of two system descriptions in the web browser.
