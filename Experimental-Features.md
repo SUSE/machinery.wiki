@@ -28,6 +28,6 @@ machinery config experimental_features off
 
     The global `--exclude` option allows for specifying filters according to [Filter specification](https://github.com/SUSE/machinery/blob/master/docs/Filtering-Design.md). Currently the `inspect` and `show` commands adhere to those filters.
 
-* HTML output for `compare` command
+* `--html` option for the `compare` command
 
    The `--html` option passed to `machinery compare` shows the comparison of two system descriptions in the web browser.
