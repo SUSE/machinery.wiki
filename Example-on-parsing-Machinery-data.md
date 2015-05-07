@@ -1,0 +1,24 @@
+# Parsing machinery data from external applications
+
+Machinery stores its data in ```~/machinery/<name_of_the_inspected_system>/manifest.json```. This file can be parsed from other applications via normal json methods.
+
+## Example for Python
+
+```
+import json
+
+# Open JSON file and read it
+with open('manifest.json') as json_file:
+  data = json.load(json_file)
+
+# iterate over a list
+for package in data["packages"]:
+  print("Package name: " + package["name"])
+  print("  Version:" + package["version"])
+  print("  Release:" + package["release"])
+
+# Access single values from the data
+print("OS name:" + data["os"]["name"])
+print("OS version: " + data["os"]["version"])
+print("Init System: " + data["services"]["init_system"])
+```
