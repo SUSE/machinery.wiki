@@ -21,3 +21,4 @@ There is some supplementary information for developers here:
 * [[Commit Guidelines]]
 * [[Licensing]]
 * [[System Description Format]]
+* [[Example on parsing Machinery data]]
