@@ -18,7 +18,7 @@ for package in data["packages"]:
   print("  Release:" + package["release"])
 
 # Access single values from the data
-print("OS name:" + data["os"]["name"])
+print("OS name: " + data["os"]["name"])
 print("OS version: " + data["os"]["version"])
 print("Init System: " + data["services"]["init_system"])
 ```
