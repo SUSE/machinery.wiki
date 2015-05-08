@@ -30,7 +30,7 @@ As the machinery [System Description Format](https://github.com/SUSE/machinery/w
 format_version = data["meta"]["format_version"]
 print("System Description Version: " + str(format_version))
 
-# Check if format_format is the required version
+# Check if format_version is the required version
 if format_version != 3:
   print("Unsupported format version")
   exit(1)
