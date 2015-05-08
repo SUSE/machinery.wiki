@@ -1,7 +1,7 @@
 ## Parsing machinery data from external applications
 
 Machinery stores its data in ```~/.machinery/<name_of_the_inspected_system>/manifest.json```. This file can be parsed from other applications via normal json methods.
-As the machinery [System Description Format](https://github.com/SUSE/machinery/wiki/System-Description-Format) has a format_version number you need to check if you parser is working for the version of a specific manifest file.
+As the machinery [System Description Format](https://github.com/SUSE/machinery/wiki/System-Description-Format) has a format_version number you need to check if your parser is working for the version of a specific manifest file.
 
 ### Example for Python
 
