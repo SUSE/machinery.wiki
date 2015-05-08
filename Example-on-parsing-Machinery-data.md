@@ -14,8 +14,8 @@ with open('manifest.json') as json_file:
 # iterate over a list
 for package in data["packages"]:
   print("Package name: " + package["name"])
-  print("  Version:" + package["version"])
-  print("  Release:" + package["release"])
+  print("  Version: " + package["version"])
+  print("  Release: " + package["release"])
 
 # Access single values from the data
 print("OS name: " + data["os"]["name"])
