@@ -23,7 +23,7 @@ print("OS version: " + data["os"]["version"])
 print("Init System: " + data["services"]["init_system"])
 ```
 
-As the machinery [System Description Format](https://github.com/SUSE/machinery/wiki/System-Description-Format) is versioned you need to check if you parser is working for the verison of a specific manifest file:
+As the machinery [System Description Format](https://github.com/SUSE/machinery/wiki/System-Description-Format) is versioned you need to check if you parser is working for the version of a specific manifest file:
 
 ```
 # Access System Description format version
