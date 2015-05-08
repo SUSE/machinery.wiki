@@ -1,8 +1,8 @@
-# Parsing machinery data from external applications
+## Parsing machinery data from external applications
 
 Machinery stores its data in ```~/.machinery/<name_of_the_inspected_system>/manifest.json```. This file can be parsed from other applications via normal json methods.
 
-## Example for Python
+### Example for Python
 
 ```
 import json
