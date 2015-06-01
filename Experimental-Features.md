@@ -1,4 +1,5 @@
-# Experimental Machinery Features
+# Experimental Machinery Features for Developers
+
 As Machinery gets a lot new features that might not yet be stable enough for every day use but might already be very interesting to users, we added an Experimental Feature switch to the machinery configuration in order to enable such features. We also list current experimental features available for machinery on this wiki page to give an overview.
 
 ## Enabling experimental features
@@ -24,9 +25,58 @@ machinery config experimental_features off
 ## Current experimental features
 
 * Global `--exclude` option
+	#### DESCRIPTION
 
-    The global `--exclude` option allows for specifying filters according to [Filter specification](https://github.com/SUSE/machinery/blob/master/docs/Filtering-Design.md). Currently the `inspect` and `show` commands adhere to those filters.
+    The global `--exclude` is able to filter the given path when using `inspect` or `show` command. It's possible to use black and white listening. 
+
+	####USAGE
+
+	*	Using filters in their generic form is possible with the global 
+
+			--exclude=filter_definition 
+
+		option which is available in all commands.
+
+	* 	Multiple filters can be read from a file by using a @-prefixed file name as argument: 
+
+			--exclude=@FILENAME.
+
+	* 	When applying the filters you can decide whether to use white- or black- listening.
+
+		Blacklist: 
+		excludes the given path / directory
+		
+			$ machinery --exclude=filter_definition COMMAND HOSTNAME
+
+		Whitelist
+		excludes everything but the given path / directory	
+
+			$ machinery --exclude=/unmanaged_files/files/name!=/var/cache/ inspect myhost
+
+		For more information visit: 	[Filter specification](https://github.com/SUSE/machinery/blob/master/docs/Filtering-Design.md)
+	
+	#### EXAMPLES
+
+	*		Excludes /var/cache from unmanaged files on inspection of host **myhost**:
+
+	        $ machinery --exclude=/unmanaged_files/files/name=/var/cache/ inspect myhost
+
+	* Show all enabled services in description **myhost**:
+	
+			  $ machinery --exclude='/services/services/state!=enabled' show myhost
+
+	* Excludes filters, which are line separated in given **myfile.txt** file:
+
+			  $ machinery --exclude=@/tux/home/myfile.txt inspect myhost
 
 * `--html` option for the `compare` command
 
-   The `--html` option passed to `machinery compare` shows the comparison of two system descriptions in the web browser.
+	#### DESCRIPTION
+	   The `--html` option passed to `machinery compare` shows the comparison of two system descriptions in the  web browser.
+
+	#### EXAMPLE
+
+	* Compares **myhost** and **yourhost** and opens a comparison in HTML format in your web browser:
+
+			$ machinery compare --html myhost yourhost
+
