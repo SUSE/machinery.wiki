@@ -27,7 +27,7 @@ machinery config experimental_features off
 * Global `--exclude` option
 	#### DESCRIPTION
 
-    The global `--exclude` option allows for specifying filters [Filter specification](https://github.com/SUSE/machinery/blob/master/docs/Filtering-Design.md).
+    The global `--exclude` is able to filter the given path when using `inspect` or `show` command. It's possible to use black and white listening. 
 
 	####USAGE
 
