@@ -746,3 +746,9 @@ version of Machinery.
 * Schema version 3 stores the analyzed data under the directory "analyze" and config files diffs in the config_file_diffs subdirectory. So the existing directory config-file-diffs needs to be moved.
 
 * It also adds a "package_manager" attribute to the repository.
+
+### Version 4
+
+* Schema version 4 adds a "type" attribute to [[changed-managed-files|System Description Format#changed-managed-files]] and [[config-files|System Description Format#config-files]] with the possible values "files", "directories" and "links".
+
+* For both scopes an additional attribute "target_path" was introduced which will be only added in case of the file type "links" to store the destination
