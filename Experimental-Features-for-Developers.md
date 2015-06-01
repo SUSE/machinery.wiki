@@ -53,6 +53,8 @@ machinery config experimental_features off
 
 			$ machinery --exclude=/unmanaged_files/files/name!=/var/cache/ inspect myhost
 
+		For more information visit: 	[Filter specification](https://github.com/SUSE/machinery/blob/master/docs/Filtering-Design.md)
+	
 	
 	#### EXAMPLES
 
