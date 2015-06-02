@@ -157,7 +157,7 @@ JSON Example:
       "user": "root",
       "group": "root",
       "mode": "600",
-      "type": "files"
+      "type": "file"
     },
     {
       "name": "/etc/cron.daily/mdadm",
@@ -167,7 +167,7 @@ JSON Example:
       "changes": [
         "deleted"
       ],
-      "type": "files"
+      "type": "file"
     },
     {
       "name": "/etc/sshd/ssh_config",
@@ -175,7 +175,7 @@ JSON Example:
       "package_version:" "1.2.3-4",
       "status:"           "error",
       "error_message:"    "some error message that would appear",
-      "type": "files"
+      "type": "file"
     }
   ]
 }
@@ -269,7 +269,7 @@ JSON Example
       "user": "root",
       "group": "root",
       "mode": "600",
-      "type": "files"
+      "type": "file"
     },
     {
       "name": "/etc/cron.daily/mdadm",
@@ -279,7 +279,7 @@ JSON Example
       "changes": [
         "deleted"
       ],
-      "type": "files"
+      "type": "file"
     },
     {
       "name": "/etc/sshd/ssh_config",
@@ -287,7 +287,7 @@ JSON Example
       "package_version:" "1.2.3-4",
       "status:"          "error",
       "error_message:"   "some error message that would appear",
-      "type": "files"
+      "type": "file"
     }
   ]
 }
@@ -749,6 +749,6 @@ version of Machinery.
 
 ### Version 4
 
-* Schema version 4 adds a "type" attribute to [[changed-managed-files|System Description Format#changed-managed-files]] and [[config-files|System Description Format#config-files]] with the possible values "files", "directories" and "links".
+* Schema version 4 adds a "type" attribute to [[changed-managed-files|System Description Format#changed-managed-files]] and [[config-files|System Description Format#config-files]] with the possible values "file", "directory" and "link".
 
-* For both scopes an additional attribute "target_path" was introduced which will be only added in case of the file type "links" to store the destination.
+* For both scopes an additional attribute "target_path" was introduced which will be only added in case of the file type "link" to store the destination.
