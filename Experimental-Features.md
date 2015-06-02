@@ -1,4 +1,4 @@
-# Experimental Machinery Features for Developers
+# Experimental Machinery Features
 
 As Machinery gets a lot new features that might not yet be stable enough for every day use but might already be very interesting to users, we added an Experimental Feature switch to the machinery configuration in order to enable such features. We also list current experimental features available for machinery on this wiki page to give an overview.
 
@@ -53,7 +53,9 @@ machinery config experimental_features off
 
 			$ machinery --exclude=/unmanaged_files/files/name!=/var/cache/ inspect myhost
 
-		For more information visit: 	[Filter specification](https://github.com/SUSE/machinery/blob/master/docs/Filtering-Design.md)
+	* Each filter has to begin with a scope and needs to include an argument which can be compared with the term given behind the equals sign. Available scopes and arguments can be seen on [System Description Format  wiki page.](https://github.com/SUSE/machinery/wiki/System-Description-Format)
+		
+		For more information about visit: 	[Filter specification](https://github.com/SUSE/machinery/blob/master/docs/Filtering-Design.md)
 	
 	#### EXAMPLES
 
