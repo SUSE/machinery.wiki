@@ -54,13 +54,12 @@ A simplified example of the manifest can look like this:
         ],
         "user": "root",
         "group": "ntp",
-        "mode": "640",
-        "type": "file
+        "mode": "640"
       }
     ]
   },
   "meta": {
-    "format_version": 4,
+    "format_version": 2,
     "os": {
       "modified": "2014-08-22T14:34:59Z",
       "hostname": "host.example.org"
@@ -97,7 +96,7 @@ The global scope contains a meta object that holds this information about the in
 JSON Example:
 ```json
 "meta": {
-    "format_version": 4,
+    "format_version": 2,
     "services": {
       "modified": "2014-09-09T08:27:51Z",
       "hostname": "192.168.121.109"
@@ -156,8 +155,7 @@ JSON Example:
       ],
       "user": "root",
       "group": "root",
-      "mode": "600",
-      "type": "file"
+      "mode": "600"
     },
     {
       "name": "/etc/cron.daily/mdadm",
@@ -166,16 +164,14 @@ JSON Example:
       "status": "changed",
       "changes": [
         "deleted"
-      ],
-      "type": "file"
+      ]
     },
     {
-      "name": "/etc/sshd/ssh_config",
-      "package_name:" "ssh",
-      "package_version:" "1.2.3-4",
-      "status:"           "error",
-      "error_message:"    "some error message that would appear",
-      "type": "file"
+       "name": "/etc/sshd/ssh_config",
+       "package_name:" "ssh",
+       "package_version:" "1.2.3-4",
+       "status:"           "error",
+       "error_message:"    "some error message that would appear"
     }
   ]
 }
@@ -268,8 +264,7 @@ JSON Example
       ],
       "user": "root",
       "group": "root",
-      "mode": "600",
-      "type": "file"
+      "mode": "600"
     },
     {
       "name": "/etc/cron.daily/mdadm",
@@ -278,16 +273,14 @@ JSON Example
       "status": "changed",
       "changes": [
         "deleted"
-      ],
-      "type": "file"
+      ]
     },
     {
-      "name": "/etc/sshd/ssh_config",
-      "package_name:" "ssh",
-      "package_version:" "1.2.3-4",
-      "status:"          "error",
-      "error_message:"   "some error message that would appear",
-      "type": "file"
+       "name": "/etc/sshd/ssh_config",
+       "package_name:" "ssh",
+       "package_version:" "1.2.3-4",
+       "status:"          "error",
+       "error_message:"   "some error message that would appear"
     }
   ]
 }
@@ -746,9 +739,3 @@ version of Machinery.
 * Schema version 3 stores the analyzed data under the directory "analyze" and config files diffs in the config_file_diffs subdirectory. So the existing directory config-file-diffs needs to be moved.
 
 * It also adds a "package_manager" attribute to the repository.
-
-### Version 4
-
-* Schema version 4 adds a "type" attribute to [[changed-managed-files|System Description Format#changed-managed-files]] and [[config-files|System Description Format#config-files]] with the possible values "file", "directory" and "link".
-
-* For both scopes an additional attribute "target_path" was introduced which will be only added in case of the file type "link" to store the destination.
