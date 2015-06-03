@@ -1,4 +1,3 @@
-# Experimental Machinery Features
 
 Machinery gets lots of new features that might be interesting for users.
 As these features could not be stable enough for every day use, we have added an experimental feature option in the Machinery configuration file.
