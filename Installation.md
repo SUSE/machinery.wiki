@@ -2,9 +2,13 @@ We provide various ways how to install Machinery.
 
 ## Install on openSUSE
 
-The quickest way to install Machinery is the one-click install from our [homepage](http://machinery-project.org/).
+The quickest way to install Machinery is the one-click installer:
 
-We provide packages in the [public openSUSE build service](http://build.opensuse.org). You can use the [software search](http://software.opensuse.org) to find the package. The package is part of the systems management project.
+* [Install on openSUSE 13.2](http://software.opensuse.org/ymp/systemsmanagement:machinery/openSUSE_13.2/machinery.ymp?base=openSUSE%3A13.2query=machinery)
+* [Install on openSUSE 13.1](http://software.opensuse.org/ymp/systemsmanagement:machinery/openSUSE_13.1/machinery.ymp?base=openSUSE%3A13.1query=machinery)
+* [Install on openSUSE Tumbleweed](http://software.opensuse.org/ymp/systemsmanagement:machinery/openSUSE_Tumbleweed/machinery.ymp?base=openSUSE%3ATumbleweed&query=machinery)
+
+You can find all available variants of the [Machinery packages in the openSUSE software search](https://software.opensuse.org/package/machinery). The sources of the packages are maintained as [Machinery package in the Open Build Service](https://build.opensuse.org/package/show/systemsmanagement:machinery/machinery).
 
 ## Install from source
 
