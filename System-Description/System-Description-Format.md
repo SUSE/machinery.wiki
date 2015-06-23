@@ -1,1 +1,1 @@
-The format of system descriptions is documented [here] (https://github.com/SUSE/machinery/blob/master/docs/System-Description-Format.md).
+The format of system descriptions is documented in the [Machinery Repository] (https://github.com/SUSE/machinery/blob/master/docs/System-Description-Format.md).
