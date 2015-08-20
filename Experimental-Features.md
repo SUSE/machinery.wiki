@@ -26,5 +26,5 @@ machinery config experimental_features off
 ## Current Experimental Features
 
 * Global `--exclude` option see [here](https://github.com/SUSE/machinery/wiki/Global-%60exclude%60-option)
-* `--html` option for `compare` command see [here](https://github.com/SUSE/machinery/wiki/--html-option-for-the-compare-command)
-* `containerize -o | --output-dir` command see [here](https://github.com/SUSE/machinery/wiki/containerize--o-%7C---output-dir-command) 
+* `--html` option for `compare` command see [here](https://github.com/SUSE/machinery/wiki/%60html%60-Option-for-the-%60compare%60-Command)
+* `containerize -o | --output-dir` command see [here](https://github.com/SUSE/machinery/wiki/%60containerize--o-%7C---output-dir%60-Command) 
