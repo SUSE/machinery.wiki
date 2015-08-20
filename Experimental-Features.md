@@ -102,5 +102,5 @@ Write the docker container description to a subdirectory at the specified direct
 
 #### EXAMPLES
 * Detects workloads from system description **myhost** and writes it to the **/tmp** directory:
-        $ machinery containerize myhost --container-dir /tmp
+			$ machinery containerize myhost --container-dir /tmp
  
