@@ -84,7 +84,7 @@ machinery config experimental_features off
 	* Compares **myhost** and **yourhost** and opens a comparison in HTML format in your web browser:
 
 			$ machinery compare --html myhost yourhost
-* `containerize -c | --container-dir` command
+* `containerize -o | --output-dir` command
 
 
 #### DESCRIPTION
@@ -97,12 +97,12 @@ Detects workloads from a system description and creates a recommendation for cor
 Name of the system description.
 
 #### OPTIONS
-* `-c CONTAINER-DIR`, `--container-dir=CONTAINER-DIR` (required):
+* `-o OUTPUT-DIR`, `--output-dir=OUTPUT-DIR` (required):
 Write the docker application related files to a subdirectory at the specified directory.
 
 #### EXAMPLES
 * Detects workloads from system description **myhost** and writes it to the **/tmp** directory:
 ```
-$ machinery containerize myhost --container-dir /tmp
+$ machinery containerize myhost --output-dir /tmp
 ```
  
