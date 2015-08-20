@@ -25,7 +25,7 @@ machinery config experimental_features off
 
 ## Current Experimental Features
 
-### Global `--exclude` option
+* Global `--exclude` option
 	#### DESCRIPTION
 
     This option filters the given path when using the `inspect` or `show` commands.
@@ -74,7 +74,7 @@ machinery config experimental_features off
 
 			  $ machinery --exclude=@/tux/home/myfile.txt inspect myhost
 
-### `--html` option for the `compare` command
+* `--html` option for the `compare` command
 
 	#### DESCRIPTION
 	   The `--html` option passed to `machinery compare` shows the comparison of two system descriptions in the web browser.
@@ -84,7 +84,7 @@ machinery config experimental_features off
 	* Compares **myhost** and **yourhost** and opens a comparison in HTML format in your web browser:
 
 			$ machinery compare --html myhost yourhost
-### `containerize -o | --output-dir` command
+* `containerize -o | --output-dir` command
 
 
 #### DESCRIPTION
