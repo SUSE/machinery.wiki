@@ -84,3 +84,23 @@ machinery config experimental_features off
 	* Compares **myhost** and **yourhost** and opens a comparison in HTML format in your web browser:
 
 			$ machinery compare --html myhost yourhost
+* `containerize -c | --container-dir` command
+
+
+#### DESCRIPTION
+
+Detects workloads from a system description and creates a recommendation for corresponding container setup
+
+#### ARGUMENTS
+
+* **NAME** (required):
+Name of the system description.
+
+#### OPTIONS
+* `-c CONTAINER-DIR`, `--container-dir=CONTAINER-DIR` (required):
+Write the docker container description to a subdirectory at the specified directory.
+
+#### EXAMPLES
+* Detects workloads from system description **myhost** and writes it to the **/tmp** directory:
+        $ machinery containerize myhost --container-dir /tmp
+ 
