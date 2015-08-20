@@ -98,7 +98,7 @@ Name of the system description.
 
 #### OPTIONS
 * `-c CONTAINER-DIR`, `--container-dir=CONTAINER-DIR` (required):
-Write the docker container description to a subdirectory at the specified directory.
+Write the docker application related files to a subdirectory at the specified directory.
 
 #### EXAMPLES
 * Detects workloads from system description **myhost** and writes it to the **/tmp** directory:
