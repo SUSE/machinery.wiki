@@ -74,6 +74,7 @@ For more information about filtering visit:	[Filtering System Descriptions](http
 * Excludes filters, which are line separated in given **myfile.txt** file:
 
 			  $ machinery --exclude=@/tux/home/myfile.txt inspect myhost
+
 ### `--html' option for `compare` command
 
 #### DESCRIPTION
@@ -84,3 +85,23 @@ The `--html` option passed to `machinery compare` shows the comparison of two sy
 * Compares **myhost** and **yourhost** and opens a comparison in HTML format in your web browser:
 
 			$ machinery compare --html myhost yourhost
+
+### `containerize -o | --output-dir` command
+
+#### ARGUMENTS
+
+* **NAME** (required):
+
+Name of the system description.
+
+#### OPTIONS
+* `-o OUTPUT-DIR`, `--output-dir=OUTPUT-DIR` (required):
+
+Write the docker application related files to a subdirectory at the specified directory.
+
+#### EXAMPLES
+* Detects workloads from system description **myhost** and writes it to the **/tmp** directory:
+```
+$ machinery containerize myhost --output-dir /tmp
+```
+ 
