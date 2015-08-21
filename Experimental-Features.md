@@ -74,3 +74,13 @@ For more information about filtering visit:	[Filtering System Descriptions](http
 * Excludes filters, which are line separated in given **myfile.txt** file:
 
 			  $ machinery --exclude=@/tux/home/myfile.txt inspect myhost
+### `--html' option for `compare` command
+
+#### DESCRIPTION
+The `--html` option passed to `machinery compare` shows the comparison of two system descriptions in the web browser.
+
+#### EXAMPLE
+
+* Compares **myhost** and **yourhost** and opens a comparison in HTML format in your web browser:
+
+			$ machinery compare --html myhost yourhost
