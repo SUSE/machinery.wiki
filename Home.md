@@ -14,7 +14,7 @@ This Wiki provides a place for collecting additional documentation, in particula
 
 Technical documentation is primarily collected in the [`docs`](https://github.com/SUSE/machinery/tree/master/docs) directory in the code repository. There you can find design documents for the internals of Machinery.
 
-Machinery is open source. We welcome contributions. Plese read the guidelines in the CONTRIBUTING.md for more details.
+Machinery is open source. We welcome contributions. Plese read the guidelines in the [CONTRIBUTING.md](https://github.com/SUSE/machinery/blob/master/CONTRIBUTING.md) for more details.
 
 There is some supplementary information for developers here:
 
