@@ -1,12 +1,14 @@
-### Our license
+This guide describes what license we use and gives developer some instructions how they should implement the license text into documents.
+
+## Our license
 
 Machinery is licensed under the [GPL v3](http://www.gnu.org/copyleft/gpl.html).
 
-### COPYING file
+## COPYING file
 
 There is a file named COPYING in our repository's root folder. This file contains the full license text.
 
-### License header in source files
+## License header in source files
 
 All source files of machinery written by SUSE should include this license header:
 
@@ -32,7 +34,7 @@ All source files of machinery written by SUSE should include this license header
 
 Source files written by other people should include corresponding license headers.
 
-### Licenses of dependencies
+## Licenses of dependencies
 
 All ruby gems that we use in our code must be GPL v3 compatible. We checked this and they were all ok. There is a full list of [[licenses of the used ruby gems|Licenses-of-used-ruby-gems]].
 
