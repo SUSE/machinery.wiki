@@ -18,7 +18,5 @@ Machinery is open source. We welcome contributions. Plese read the guidelines in
 
 There is some supplementary information for developers here:
 
-* [[Commit Guidelines]]
-* [[Licensing]]
 * [[System Description Format]]
 * [[Example on parsing Machinery data]]
