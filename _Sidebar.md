@@ -10,9 +10,9 @@
 
 ## Howtos
 
-* [[How to upgrade a SLES 11 SP3 system to SLES 12]]
-* [[How to migrate a RHEL 6 system to SLES 12]]
-* [[Example on parsing Machinery data]]
+* [[How to Upgrade a SLES 11 SP3 System to SLES 12]]
+* [[How to Migrate a RHEL 6 System to SLES 12]]
+* [[Example on Parsing Machinery Data]]
 
 ## Contributing to Machinery
 
