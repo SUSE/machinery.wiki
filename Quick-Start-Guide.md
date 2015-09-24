@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 This quick start guide explains to new users how to [install Machinery](#installation-of-machinery) and shows the first steps how to [use Machinery](#first-usage).
 
 ## Installation of Machinery
