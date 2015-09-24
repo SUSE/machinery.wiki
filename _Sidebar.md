@@ -4,6 +4,9 @@
 
 ## Using Machinery
 
+* [[Quick Start Guide]]
+* [[Installation on SUSE Distributions]]
+* [[Installation on Other Distributions]]
 * [[Installation]]
 * [[Documentation]]
 * [[System Description Format]]
