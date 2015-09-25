@@ -43,7 +43,7 @@ Machinery is part of the module `Advanced System Management` in SLES. Install it
 
 2. Click `Select Extensions`.
 
-3. Select `Advanced System Management Module 12`.
+3. Select `Advanced Systems Management Module 12`.
 
 4. Proceed with `Next` and accept the package selections.
 
