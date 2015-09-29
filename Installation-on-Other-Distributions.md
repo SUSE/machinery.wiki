@@ -1,4 +1,4 @@
-If you use another distribution than openSUSE or SLE, this section describes how to install Machinery on those distributions which don't ship pre-build packages. Installation instructions by distribution only vary by commands.
+If you use another distribution than openSUSE or SLE, this section describes how to install Machinery requirements on those distributions which don't ship pre-build packages. Installation instructions by distribution only vary by commands.
 
 #### Installation Requirements
 
