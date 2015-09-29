@@ -1,12 +1,6 @@
-This quick start guide explains to new users how to [install Machinery](#installation-of-machinery) and shows the first steps how to [use Machinery](#first-usage).
+This quick start guide shows the first steps how to [use Machinery](#first-usage) to new users.
 
-## Installation of Machinery
-Machinery runs on a variety of Linux distributions. The installation of Machinery is well integrated in SUSE Linux Enterprise Server 12 and openSUSE. You can also install Machinery on other Linux distributions.
-
-- [[Installation on SUSE Distributions]]
-- [[Installation on Other Distributions]]
-
-## First Usage
+If you haven't installed Machinery yet, please follow the instructions of the [[Install]] guide.
 
 Machinery is based on the idea of an universal system description. It describes the configuration and content of a system. Machinery can create such a system description by inspecting a running system. For an inspection Machinery retrieves information about a machine via SSH and stores it as a system description.
 
