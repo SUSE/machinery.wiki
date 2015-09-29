@@ -1,6 +1,6 @@
 This quick start guide shows the first steps how to [use Machinery](#first-usage) to new users.
 
-If you haven't installed Machinery yet, please follow the instructions of the [[Install]] guide.
+If you haven't installed Machinery yet, please follow the instructions of the [[Installation Guide|Installation]].
 
 Machinery is based on the idea of an universal system description. It describes the configuration and content of a system. Machinery can create such a system description by inspecting a running system. For an inspection Machinery retrieves information about a machine via SSH and stores it as a system description.
 
