@@ -20,19 +20,19 @@ $ ssh-copy-id root@$MYHOST
    ```
 $ machinery inspect $MYHOST
    ```
-   ![machinery-inspect.png](https://raw.githubusercontent.com/SUSE/alfred/master/quickstart/images/machinery-inspect.png?token=AH5zm__du5zSkB3nhzwWUjLuBaHNdaf8ks5WC6CHwA%3D%3D)
+   ![machinery-inspect.png](https://raw.githubusercontent.com/SUSE/alfred/master/quickstart/images/machinery-inspect.png?token=AH5zm6ViWquH-0E1YAWxIoSz1YETAuoKks5WHRKnwA%3D%3D)
 
 3. **Review the results of the inspection**
    ```
 $ machinery show $MYHOST
    ```
-   ![machinery-show.png](https://raw.githubusercontent.com/SUSE/alfred/master/quickstart/images/machinery-show.png?token=AH5zm0vLdSeOyowAwfeb6d87pAssBLxjks5WC6BiwA%3D%3D)
+   ![machinery-show.png](https://raw.githubusercontent.com/SUSE/alfred/master/quickstart/images/machinery-show.png?token=AH5zm9nq-nnnRQiEHn6pYF_UgdDAESpSks5WHRLSwA%3D%3D)
 
 4. **Review the results of the inspection in your web browser**
    ```
 $ machinery show $MYHOST --html
    ```
-   ![machinery-list.png](https://raw.githubusercontent.com/SUSE/alfred/master/quickstart/images/machinery-show-html.png?token=AH5zm1VinYDJ35EoXKOPHCcDZpL0nHhfks5WC6lvwA%3D%3D)
+   ![machinery-list.png](https://raw.githubusercontent.com/SUSE/alfred/master/quickstart/images/machinery-show-html.png?token=AH5zmwux-HSVyxaxhqJF0MzdNHj76cRRks5WHRLtwA%3D%3D)
 
 
 5. **Work with system descriptons**
@@ -40,7 +40,7 @@ $ machinery show $MYHOST --html
     ```
 $ machinery list
     ```
-    ![machinery-list.png](https://raw.githubusercontent.com/SUSE/alfred/master/quickstart/images/machinery-list.png?token=AH5zm2fitzlEN9ORKy13dN_UanNm0RpZks5WC6A-wA%3D%3D)
+    ![machinery-list.png](https://raw.githubusercontent.com/SUSE/alfred/master/quickstart/images/machinery-list.png?token=AH5zm_R-gmENpTl6qkLlbx_XIJtBLmUWks5WHRL8wA%3D%3D)
 
   * **Copy a system description**
     ```
