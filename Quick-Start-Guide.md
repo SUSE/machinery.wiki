@@ -35,7 +35,7 @@ $ machinery show $MYHOST --html
    ![machinery-list.png](https://raw.githubusercontent.com/wiki/SUSE/machinery/quickstart-images/machinery-show-html.png)
 
 
-5. **Work with system descriptons**
+5. **Work with system descriptions**
   * **List all system descriptions**
     ```
 $ machinery list
@@ -68,7 +68,7 @@ $ machinery help
 $ machinery COMMAND --help
       ```
     
-  Machinery also guides you through a typlical workflow by showing hints. After many commands Machinery prints a hint on which command you probably want to run next.
+  Machinery also guides you through a typical workflow by showing hints. After many commands Machinery prints a hint on which command you probably want to run next.
 
   There is [user documentation](http://machinery-project.org/manual.html) which describes the Machinery's commands in detail.
    
