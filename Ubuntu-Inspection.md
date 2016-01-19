@@ -11,7 +11,7 @@
 ### Service inspector
 
 * Ubuntu uses upstart as init process
-* not all services have been converted to upstart yet, some still are handled only with SysV tools
+* Not all services have been converted to upstart yet, some still are handled only with SysV tools
 
 **Thus machinery needs to query services using upstart and SysV tools for complete coverage**
 **We set the value of the ```legacy_sysv``` field in the manifest to true to indicate the mixed state**
