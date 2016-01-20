@@ -17,12 +17,12 @@ format_version = data["meta"]["format_version"]
 print("System Description Version: " + str(format_version))
 
 # Check if format_version is the required version
-if format_version != 3:
+if format_version != 6:
   print("Unsupported format version")
   exit(1)
 
 # iterate over a list
-for package in data["packages"]:
+for package in data["packages"]["_elements"]:
   print("Package name: " + package["name"])
   print("  Version: " + package["version"])
   print("  Release: " + package["release"])
@@ -30,5 +30,5 @@ for package in data["packages"]:
 # Access single values from the data
 print("OS name: " + data["os"]["name"])
 print("OS version: " + data["os"]["version"])
-print("Init System: " + data["services"]["init_system"])
+print("Init System: " + data["services"]["_attributes"]["init_system"])
 ```
