@@ -24,13 +24,13 @@ cd /tmp/opensuse_container/opensuse_docker-autoyast
 less README.md
 ```
 
-E.g. 
-command to serve autoyast file:
+E.g.<br>
+- Command to serve autoyast file:
 ```
 cd /tmp/opensuse_container/opensuse_docker-autoyast; python -m SimpleHTTPServer
 ```
 
-boot options to be provided to installation:
+- Boot options to be provided to installation:
 ```
 autoyast2=http://10.160.4.45:8000/autoinst.xml
 ```
