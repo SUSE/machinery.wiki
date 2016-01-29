@@ -48,7 +48,7 @@ autoyast2=http://10.160.4.45:8000/autoinst.xml
 
 The installation is now starting and runs automatically using the autoyast config
 
-## compare newly created VM with original docker image
+## Compare newly created VM with original docker image
 
 After the installation has finished you can inspect the newly created VM using machinery with
 
