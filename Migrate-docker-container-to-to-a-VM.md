@@ -1,26 +1,26 @@
 ### Inspect the container
 
 ```
-machinery inspect-container --extract-files opensuse
+machinery inspect-container --extract-files --name opensuse_docker opensuse
 ```
 
 ### Export the inspected data as autoyast config
 
 ```
-./bin/machinery export-autoyast --autoyast-dir /tmp/opensuse_container opensuse
+./bin/machinery export-autoyast --autoyast-dir /tmp/opensuse_container opensuse_docker
 ```
 
 ### Get required commands and boot options from the README in the exported data
 
 ```
-cd /tmp/opensuse_container/opensuse-autoyast
+cd /tmp/opensuse_container/opensuse_docker-autoyast
 less README.md
 ```
 
 E.g. 
 command to serve autoyast file:
 ```
-cd /tmp/opensuse_container/opensuse-autoyast; python -m SimpleHTTPServer
+cd /tmp/opensuse_container/opensuse_docker-autoyast; python -m SimpleHTTPServer
 ```
 
 boot options to be provided to installation:
@@ -47,3 +47,28 @@ autoyast2=http://10.160.4.45:8000/autoinst.xml
 - Click _Finish_
 
 The installation is now starting and runs automatically using the autoyast config
+
+## compare newly created VM with original docker image
+
+After the installation has finished you can inspect the newly created VM using machinery with
+
+```
+machinery inspect --extract-files --name opensuse_vm $IP_of_vm
+```
+
+you have to make sure that sshd is running though as in the docker container it is not enabled and thus machinery would not enable it in the created VM as well. Also many docker containers lack _rsync_ which also is required by machinery, so install that as well.
+
+
+and then compare the docker description with the VM description:
+
+```
+./bin/machinery compare opensuse opensuse_vm
+```
+
+To see the differences in a browser, use
+
+```
+./bin/machinery compare opensuse opensuse_vm --html and enter the provided url in your browser
+```
+
+
