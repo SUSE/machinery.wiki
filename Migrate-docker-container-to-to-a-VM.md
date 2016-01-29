@@ -59,7 +59,7 @@ machinery inspect --extract-files --name opensuse_vm $IP_of_vm
 you have to make sure that sshd is running though as in the docker container it is not enabled and thus machinery would not enable it in the created VM as well. Also many docker containers lack _rsync_ which also is required by machinery, so install that as well.
 
 
-and then compare the docker description with the VM description:
+Now compare the docker description with the VM description:
 
 ```
 ./bin/machinery compare opensuse opensuse_vm
@@ -68,7 +68,8 @@ and then compare the docker description with the VM description:
 To see the differences in a browser, use
 
 ```
-./bin/machinery compare opensuse opensuse_vm --html and enter the provided url in your browser
+./bin/machinery compare opensuse opensuse_vm --html
 ```
 
+and enter the provided url in your browser
 
