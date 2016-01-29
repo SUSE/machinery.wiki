@@ -1,3 +1,10 @@
+Issue related to this topic:
+
+[https://github.com/SUSE/machinery/issues/1921](https://github.com/SUSE/machinery/issues/1921)
+[https://github.com/SUSE/machinery/issues/1922](https://github.com/SUSE/machinery/issues/1922)
+[https://github.com/SUSE/machinery/issues/1923](https://github.com/SUSE/machinery/issues/1923)
+
+
 ### Inspect the container
 
 ```
