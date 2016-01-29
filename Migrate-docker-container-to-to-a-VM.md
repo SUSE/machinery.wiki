@@ -4,13 +4,13 @@
 machinery inspect-container --extract-files opensuse
 ```
 
-### export the inspected data as autoyast config
+### Export the inspected data as autoyast config
 
 ```
 ./bin/machinery export-autoyast --autoyast-dir /tmp/opensuse_container opensuse
 ```
 
-### get the required command from the README in the exported data
+### Get required commands and boot options from the README in the exported data
 
 ```
 cd /tmp/opensuse_container/opensuse-autoyast
