@@ -62,14 +62,15 @@ you have to make sure that sshd is running though as in the docker container it 
 Now compare the docker description with the VM description:
 
 ```
-./bin/machinery compare opensuse opensuse_vm
+./bin/machinery compare opensuse_docker opensuse_vm
 ```
+
 
 To see the differences in a browser, use
 
 ```
-./bin/machinery compare opensuse opensuse_vm --html
+./bin/machinery compare opensuse_docker opensuse_vm --html
 ```
 
-and enter the provided url in your browser
+and enter the provided url in your browser.
 
