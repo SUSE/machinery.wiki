@@ -37,7 +37,7 @@ autoyast2=http://10.160.4.45:8000/autoinst.xml
 - Click _Forward_
 - Provide path/url to install media
 - Expand _URL options_
-- Enter Autoyast URL as provided in the README.md
+- Enter Autoyast URL as provided in the README.md **without the** _autoyast2=_ **prefix**
 - Click _Forward_
 - Choose Ram and CPU count
 - Click _Forward_
