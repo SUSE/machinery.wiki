@@ -1,16 +1,16 @@
-# Inspect the container
+### Inspect the container
 
 ```
 machinery inspect-container --extract-files opensuse
 ```
 
-# export the inspected data as autoyast config
+### export the inspected data as autoyast config
 
 ```
 ./bin/machinery export-autoyast --autoyast-dir /tmp/opensuse_container opensuse
 ```
 
-# get the required command from the README in the exported data
+### get the required command from the README in the exported data
 
 ```
 cd /tmp/opensuse_container/opensuse-autoyast
@@ -28,7 +28,7 @@ boot options to be provided to installation:
 autoyast2=http://10.160.4.45:8000/autoinst.xml
 ```
 
-# Start installation using virt-manager
+### Start installation using virt-manager
 
 - Serve the autoyast config using the command provided in the README.md
 - Start virt-manager 
