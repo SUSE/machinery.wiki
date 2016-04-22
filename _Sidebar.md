@@ -6,7 +6,7 @@
 
 * [[Installation]]
 * [[Quick Start Guide]]
-* [Documentation](http://machinery-project.org/manual.html)
+* [Documentation](http://machinery-project.org/docs/)
 * [[System Description Format]]
 
 ## Howtos
