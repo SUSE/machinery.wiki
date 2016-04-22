@@ -12,6 +12,6 @@ Machinery is open source. We welcome contributions. Please read the guidelines i
 
 ## User Documentation
 
-Our primary user documentation is the [`machinery` man page](http://machinery-project.org/manual.html). This contains the reference documentation for using Machinery including a higher-level overview and examples. When you have installed machinery on your system you can run `man machinery` to view it.
+Our primary user documentation is the [`machinery` man page](http://machinery-project.org/docs/). This contains the reference documentation for using Machinery including a higher-level overview and examples. When you have installed machinery on your system you can run `man machinery` to view it.
 
 This Wiki provides a place for collecting additional documentation, in particular for users. It is open to contributions by everybody interested.
