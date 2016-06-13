@@ -70,7 +70,7 @@ $ machinery COMMAND --help
     
   Machinery also guides you through a typical workflow by showing hints. After many commands Machinery prints a hint on which command you probably want to run next.
 
-  There is [user documentation](http://machinery-project.org/manual.html) which describes the Machinery's commands in detail.
+  There is [user documentation](http://machinery-project.org/docs/) which describes the Machinery's commands in detail.
    
    
    
