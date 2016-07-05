@@ -55,7 +55,7 @@ option which is available in all commands.
 
 			$ machinery --exclude=/unmanaged_files/name!=/var/cache/ inspect myhost
 
-* Each filter has to begin with a scope followed by an argument.<!-- toms: Scope? Where, what definition? -->
+* Each filter has to begin with a scope followed by an argument.
       The filter argument can be compared with the term given behind the equals sign. Available scopes and
       arguments can be seen on [System Description Format](https://github.com/SUSE/machinery/wiki/System-Description-Format).
 		
