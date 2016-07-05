@@ -53,7 +53,7 @@ option which is available in all commands.
    * Whitelist:
    Excludes everything but the given path or directory	
 
-			$ machinery --exclude=/unmanaged_files/files/name!=/var/cache/ inspect myhost
+			$ machinery --exclude=/unmanaged_files/name!=/var/cache/ inspect myhost
 
 * Each filter has to begin with a scope followed by an argument.<!-- toms: Scope? Where, what definition? -->
       The filter argument can be compared with the term given behind the equals sign. Available scopes and
@@ -65,11 +65,11 @@ For more information about filtering visit:	[Filtering System Descriptions](http
 
 * Excludes `/var/cache` from unmanaged files on inspection of host **myhost**:
 
-	        $ machinery --exclude=/unmanaged_files/files/name=/var/cache/ inspect myhost
+	        $ machinery --exclude=/unmanaged_files/name=/var/cache/ inspect myhost
 
 * Show all enabled services in description **myhost**:
 	
-			  $ machinery --exclude='/services/services/state!=enabled' show myhost
+			  $ machinery --exclude='/services/state!=enabled' show myhost
 
 * Excludes filters, which are line separated in given **myfile.txt** file:
 
