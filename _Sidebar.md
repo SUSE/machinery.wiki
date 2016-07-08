@@ -14,7 +14,7 @@
 * [[How to Upgrade a SLES 11 SP3 System to SLES 12]]
 * [[How to Migrate a RHEL 6 System to SLES 12]]
 * [[Example on Parsing Machinery Data]]
-* [[How to inspect a SLES 10 System]]
+* [[Workaround for inspecting a unsupported SLES 10 System]]
 
 ## Contributing to Machinery
 
