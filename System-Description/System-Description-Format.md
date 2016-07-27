@@ -1,5 +1,5 @@
-Machinery stores its system descriptions in the directory `.machinery` in the
-home directory of the user running it. Each system description is stored in its
+Machinery stores its system descriptions in the `.machinery` directory in the
+home of the user running it. Each system description is stored in a
 own sub directory and consists of a manifest file in JSON format and some sub
 directories containing extracted files.
 
