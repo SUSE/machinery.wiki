@@ -17,23 +17,23 @@ The instructions will refer to the original system as `$host_original` and the m
 
 1. Inspect the original system to create a system description which contains all the information needed to replication.
 
-```
-    machinery inspect -x $host_original
-```
+  ```
+  machinery inspect -x $host_original
+  ```
 
 2. Export the system description as AutoYaST profile
 
-```
-    machinery export-autoyast $host_target --autoyast-dir=/tmp/my_migration/
-```
+  ```
+  machinery export-autoyast $host_target --autoyast-dir=/tmp/my_migration/
+  ```
 
   This generated AutoYaST profile can be adapted to additional requirements (e.g. adding an additional hard disk,   network card, or user). This is described in the [AutoYaST ducumentation](http://doc.opensuse.org/projects/autoyast/).
 
 3. Install a new system based on the AutoYaST profile
 
-There are different ways to install a new system via AutoYaST. They are described in the section about [Invoking the Auto-Installation Process](http://doc.opensuse.org/projects/autoyast/Invoking.html#invoking_autoinst) in the AutoYaST documentation or/and in the [parameter description of Linuxrc](https://en.opensuse.org/SDB:Linuxrc#AutoYaST_Profile_Handling).
+  There are different ways to install a new system via AutoYaST. They are described in the section about [Invoking the Auto-Installation Process](http://doc.opensuse.org/projects/autoyast/Invoking.html#invoking_autoinst) in the  AutoYaST documentation or/and in the [parameter description of Linuxrc](https://en.opensuse.org/SDB:Linuxrc#AutoYaST_Profile_Handling).
 
-Follow these instructions and install a new system using the AutoYaST profile.
+  Follow these instructions and install a new system using the AutoYaST profile.
 
 ### Upgrade the new installed SLES11SP3 system 
 
