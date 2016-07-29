@@ -2,7 +2,7 @@
 
 The quickest way to install Machinery on openSUSE is the one-click installer:
 
-* [Install on openSUSE(http://machinery-project.org/machinery.ymp)
+* [Install on openSUSE](http://machinery-project.org/machinery.ymp)
 
 Alternatively you can install Machinery using zypper:
 
