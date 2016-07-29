@@ -1,6 +1,6 @@
 
 Machinery gets lots of new features that might be interesting for users.
-As these features could not be stable enough for every day use, we have added an experimental feature option in the Machinery configuration file.
+As these features might not be stable enough for every day use, we have added an experimental feature option in the Machinery configuration file.
 We also list current experimental features available for Machinery on this wiki page to give an overview.
 
 ## Enabling experimental features
