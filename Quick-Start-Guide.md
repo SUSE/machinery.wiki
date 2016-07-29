@@ -1,4 +1,4 @@
-This quick start guide shows the first steps using [ Machinery](#first-usage) to new users.
+This quick start guide shows the first steps using [Machinery](http://machinery-project.org/) to new users.
 
 If you haven't installed Machinery yet, please follow the instructions of the [[Installation Guide|Installation]].
 
