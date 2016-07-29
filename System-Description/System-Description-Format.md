@@ -5,5 +5,4 @@ directories containing extracted files.
 
 The detailed format is documented in the [Machinery System Description Format Specification](https://github.com/SUSE/machinery/blob/master/docs/System-Description-Format.md).
 
-The format is versioned. See the [History](https://github.com/SUSE/machinery/blob/master/docs/System-Description-Format.md#history)
-for what changed between versions.
+The format is versioned. See the [history](https://github.com/SUSE/machinery/blob/master/docs/System-Description-Format.md#history) for what changed between versions.
