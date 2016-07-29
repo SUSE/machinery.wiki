@@ -3,11 +3,6 @@ If you use another distribution than openSUSE or SLE, this section describes how
 #### Installation Requirements
 
 Depending on your Linux distribution, use the following command to install Machinery's requirements on your system:
-
-* Fedora 20, CentOS:
-  ```
-  # yum install ruby rubygems ruby-devel gcc zlib-devel patch xdg-utils
-  ```
   
 * Fedora 22:
   ```
