@@ -2,10 +2,7 @@
 
 The quickest way to install Machinery on openSUSE is the one-click installer:
 
-* [Install on openSUSE 13.1](http://software.opensuse.org/ymp/systemsmanagement:machinery/openSUSE_13.1/machinery.ymp?base=openSUSE%3A13.1query=machinery)
-* [Install on openSUSE 13.2](http://software.opensuse.org/ymp/systemsmanagement:machinery/openSUSE_13.2/machinery.ymp?base=openSUSE%3A13.2query=machinery)
-* [Install on openSUSE Tumbleweed](http://software.opensuse.org/ymp/systemsmanagement:machinery/openSUSE_Tumbleweed/machinery.ymp?base=openSUSE%3ATumbleweed&query=machinery)
-
+* [Install on openSUSE(http://machinery-project.org/machinery.ymp)
 
 Alternatively you can install Machinery using zypper:
 
