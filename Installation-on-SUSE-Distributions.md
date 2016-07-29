@@ -6,23 +6,30 @@ The quickest way to install Machinery on openSUSE is the one-click installer:
 
 Alternatively you can install Machinery using zypper:
 
+* openSUSE Leap 42.1:
+  ```
+  # zypper ar -r http://download.opensuse.org/repositories/systemsmanagement:/machinery/openSUSE_Leap_42.1/ machinery
+  # zypper ref
+  # zypper in machinery
+  ```
+
 * openSUSE 13.1:
   ```
-  # zypper ar http://download.opensuse.org/repositories/systemsmanagement:/machinery/openSUSE_13.1/ machinery
+  # zypper ar -r http://download.opensuse.org/repositories/systemsmanagement:/machinery/openSUSE_13.1/ machinery
   # zypper ref
   # zypper in machinery
   ```
 
 * openSUSE 13.2:
   ```
-  # zypper ar http://download.opensuse.org/repositories/systemsmanagement:/machinery/openSUSE_13.2/ machinery
+  # zypper ar -r http://download.opensuse.org/repositories/systemsmanagement:/machinery/openSUSE_13.2/ machinery
   # zypper ref
   # zypper in machinery
   ```
 
 * openSUSE Tumbleweed:
   ```
-  # zypper ar http://download.opensuse.org/repositories/systemsmanagement:/machinery/openSUSE_Tumbleweed/ machinery
+  # zypper ar -r http://download.opensuse.org/repositories/systemsmanagement:/machinery/openSUSE_Tumbleweed/ machinery
   # zypper ref
   # zypper in machinery
   ```
