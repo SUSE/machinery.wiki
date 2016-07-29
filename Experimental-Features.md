@@ -75,7 +75,7 @@ For more information about filtering visit:	[Filtering System Descriptions](http
 
 			  $ machinery --exclude=@/tux/home/myfile.txt inspect myhost
 
-## --extract-metadata option for `machinery inspect`
+## `--extract-metadata` option for `machinery inspect`
 
 When this option is given machinery extracts the metadata of unmanaged files (e.g. owner, group, size etc.) even if the files itself are not extracted.
 
