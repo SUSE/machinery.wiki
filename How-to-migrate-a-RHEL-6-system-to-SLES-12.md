@@ -17,11 +17,15 @@ The instructions will refer to the original system as `$host_rhel` and the migra
 
 Start with inspecting the original system to create a full description which contains all the information needed to understand the system's configuration:
 
-    $ machinery inspect $host_rhel 
+    ```
+    $ machinery inspect $host_rhel
+    ```
 
 If you are aware of directories not containing relevant data, you can filter them out. This speeds up the inspection of the system and increases the clarity of the system description:
 
+    ```
     $ machinery inspect $host_rhel --skip-files '/var/log,/var/spool,/var/lock'
+    ```
 
 ### 2. Get an Overview about the RHEL6 System
 
@@ -29,8 +33,9 @@ In this step we want to understand the system's configuration, this requires adv
 
 Open the system description of the RHEL6 system in the web browser:
 
+    ```
     $ machinery show --html $host_rhel
-
+    ```
 
 
 
@@ -114,11 +119,15 @@ There are two ways to validate that the migration was successful. The more simil
 
   We inspect the new system and create a system description:
 
+      ```
       $ machinery inspect $host_sles
+      ```
 
   This system description of the SLES system is compared to the system description of the original RHEL system:
 
+      ```
       $ machinery compare $host_sles $host_rhel
+      ```
 
   It takes advanced system administrator knowledge to decide if shown differences are intended and acceptable.
 
