@@ -9,6 +9,12 @@ Depending on your Linux distribution, use the following command to install Machi
   # dnf install ruby rubygems ruby-devel gcc zlib-devel patch xdg-utils golang
   ```
 
+* CentOS / RHEL / Oracle Linux 6 & 7:
+  ```
+  # yum install ruby rubygems ruby-devel gcc zlib-devel patch xdg-utils golang
+  # gem install rake
+  ```
+
 * Ubuntu 14.04
   ```
   # apt-get install ruby ruby-dev gcc make zlib1g-dev xdg-utils
