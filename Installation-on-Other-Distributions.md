@@ -15,9 +15,9 @@ Depending on your Linux distribution, use the following command to install Machi
   # gem install rake
   ```
 
-* Ubuntu 14.04
+* Ubuntu 16.04
   ```
-  # apt-get install ruby ruby-dev gcc make zlib1g-dev xdg-utils
+  # apt-get install ruby ruby-dev gcc make zlib1g-dev xdg-utils golang
   ```
 
 * Debian 8.2.0 (jessie)
@@ -25,7 +25,7 @@ Depending on your Linux distribution, use the following command to install Machi
   The debian pool repository is required in order to get the development packages. If it's not configured yet, you can add to the file `/etc/apt/sources.list` a line like: `deb http://ftp.de.debian.org/debian/ jessie main`.
 
   ```
-  # apt-get install ruby ruby-dev gcc make zlib1g-dev patch xdg-utils
+  # apt-get install ruby ruby-dev gcc make zlib1g-dev patch xdg-utils golang
   ```
 
 
