@@ -38,7 +38,7 @@ This option filters the given path when using the `inspect` or `show` commands.
 
 #### USAGE
 
-*	Using filters in their generic form is possible with the global 
+*	Using filters in their generic form is possible with the 
 
 			--exclude=FILTER_DEFINITION 
 
