@@ -30,7 +30,7 @@ machinery config experimental_features off
  
  
 
-## `--exclude` global option
+## `--exclude` option
 
 #### DESCRIPTION
 
@@ -53,12 +53,12 @@ option which is available in all commands.
     * Blacklist:
     Excludes the given path or directory
 		
-			$ machinery --exclude=FILTER_DEFINITION COMMAND HOSTNAME
+			$ machinery COMMAND --exclude=FILTER_DEFINITION HOSTNAME
 
    * Whitelist:
    Excludes everything but the given path or directory	
 
-			$ machinery --exclude=/unmanaged_files/name!=/var/cache/ inspect myhost
+			$ machinery inspect --exclude=/unmanaged_files/name!=/var/cache/ myhost
 
 * Each filter has to begin with a scope followed by an argument.
       The filter argument can be compared with the term given behind the equals sign. Available scopes and
@@ -70,15 +70,15 @@ For more information about filtering visit:	[Filtering System Descriptions](http
 
 * Excludes `/var/cache` from unmanaged files on inspection of host **myhost**:
 
-	        $ machinery --exclude=/unmanaged_files/name=/var/cache/ inspect myhost
+	        $ machinery inspect --exclude=/unmanaged_files/name=/var/cache/ myhost
 
 * Show all enabled services in description **myhost**:
 	
-			  $ machinery --exclude='/services/state!=enabled' show myhost
+			  $ machinery show --exclude='/services/state!=enabled' myhost
 
 * Excludes filters, which are line separated in given **myfile.txt** file:
 
-			  $ machinery --exclude=@/tux/home/myfile.txt inspect myhost
+			  $ machinery inspect --exclude=@/tux/home/myfile.txt myhost
 
 ## `--extract-metadata` option for `machinery inspect`
 
