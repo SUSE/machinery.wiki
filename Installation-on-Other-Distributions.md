@@ -6,12 +6,12 @@ Depending on your Linux distribution, use the following command to install Machi
   
 * Fedora 22:
   ```
-  # dnf install ruby rubygems ruby-devel gcc zlib-devel patch xdg-utils golang
+  # dnf install ruby rubygems ruby-devel gcc zlib-devel patch xdg-utils make golang
   ```
 
 * CentOS / RHEL / Oracle Linux 6 & 7:
   ```
-  # yum install ruby rubygems ruby-devel gcc zlib-devel patch xdg-utils golang
+  # yum install ruby rubygems ruby-devel gcc zlib-devel patch xdg-utils make golang
   # gem install rake
   ```
 
