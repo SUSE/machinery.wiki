@@ -11,62 +11,57 @@ If you don't have a separate machine to inspect, set $TARGET to `127.0.0.1` in o
 Run the following commands as normal user when inspecting remote machines. For inspecting localhost it is required to execute machinery as root.
 
 1. **Generate and copy your SSH key to the host (if you haven't done this yet)**
-   ```
-$ ssh-keygen
-$ ssh-copy-id root@$TARGET
-   ```
+```
+   $ ssh-keygen
+   $ ssh-copy-id root@$TARGET
+```
 
 2. **Run an inspection of that host**
-   ```
-$ machinery inspect $TARGET
-   ```
+
+   `$ machinery inspect $TARGET`
+
    ![machinery-inspect.png](https://raw.githubusercontent.com/wiki/SUSE/machinery/quickstart-images/machinery-inspect.png)
 
 3. **Review the results of the inspection**
-   ```
-$ machinery show $TARGET
-   ```
+
+   `$ machinery show $TARGET`
+
    ![machinery-show.png](https://raw.githubusercontent.com/wiki/SUSE/machinery/quickstart-images/machinery-show.png)
 
 4. **Review the results of the inspection in your web browser**
-   ```
-$ machinery show $TARGET --html
-   ```
+
+   `$ machinery show $TARGET --html`
+
    ![machinery-list.png](https://raw.githubusercontent.com/wiki/SUSE/machinery/quickstart-images/machinery-show-html.png)
 
 
 5. **Work with system descriptions**
-  * **List all system descriptions**
-    ```
-$ machinery list
-    ```
-    ![machinery-list.png](https://raw.githubusercontent.com/wiki/SUSE/machinery/quickstart-images/machinery-list.png)
 
-  * **Copy a system description**
-    ```
-$ machinery copy DESCRIPTION NEW_DESCRIPTION_NAME
-    ```
+   * **List all system descriptions**
 
-  * **Delete a system description**
-    ```
-$ machinery remove DESCRIPTION
-    ```
+     `$ machinery list`
+
+     ![machinery-list.png](https://raw.githubusercontent.com/wiki/SUSE/machinery/quickstart-images/machinery-list.png)
+
+   * **Copy a system description**
+
+     `$ machinery copy DESCRIPTION NEW_DESCRIPTION_NAME`
+
+   * **Delete a system description**
+
+     `$ machinery remove DESCRIPTION`
 
 6. **Learn more about the usage of Machinery**
 
    Machinery offers help and documentation on the command line:
 
-    * **Get a list of all available commands**
+   * **Get a list of all available commands**
    
-      ```
-$ machinery help
-      ```
+     `$ machinery help`
 
-    * **Get help for a specific command**
+   * **Get help for a specific command**
   
-      ```
-$ machinery COMMAND --help
-      ```
+     `$ machinery COMMAND --help`
     
   Machinery also guides you through a typical workflow by showing hints. After many commands Machinery prints a hint on which command you probably want to run next.
 
