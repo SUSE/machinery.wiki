@@ -27,13 +27,6 @@ Depending on your Linux distribution, use the following command to install Machi
   ```
   # apt-get install ruby ruby-dev gcc make zlib1g-dev patch xdg-utils golang
   ```
-* GNU Guix package manager
-
-  The following command gives you a shell, where everything is ready for `bundle install`.
-  ```
-  $ guix environment --ad-hoc ruby go bundler linux-libre-headers gcc-toolchain libvirt libxml2 libxslt
-  ```
-
 
 #### Installing Machinery through Ruby Gems
 Machinery is available in the Ruby Gems Database (https://rubygems.org/gems/machinery-tool). Install Machinery  with `gem install`:
