@@ -42,7 +42,7 @@ Machinery is part of the module `Advanced System Management` in SLES. Install it
 
 1. Start the SUSE Customer Center module:
    ```
-# yast2 scc
+   # yast2 scc
    ```
 
 2. Click `Select Extensions`.
@@ -55,5 +55,5 @@ Machinery is part of the module `Advanced System Management` in SLES. Install it
 
 5. Run as root:
    ```
-# zypper in machinery
+   # zypper in machinery
    ```
